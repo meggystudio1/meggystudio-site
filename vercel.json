@@ -35,6 +35,36 @@
       "source": "/templates/futuristic-glitch-voidlab",
       "destination": "/templates/category/tech",
       "permanent": true
+    },
+    {
+      "source": "/templates/pastel-bakery-sugar-bloom",
+      "destination": "/templates/pastel-bakery",
+      "permanent": true
+    },
+    {
+      "source": "/templates/matcha-drink-moss-matcha",
+      "destination": "/templates/matcha-drink",
+      "permanent": true
+    },
+    {
+      "source": "/templates/agritech-field-arvora",
+      "destination": "/templates/agritech-field",
+      "permanent": true
+    },
+    {
+      "source": "/templates/neon-outline-lumen",
+      "destination": "/templates/neon-outline",
+      "permanent": true
+    },
+    {
+      "source": "/templates/editorial-sci-fi-vanta",
+      "destination": "/templates/editorial-sci-fi",
+      "permanent": true
+    },
+    {
+      "source": "/templates/futuristic-solarpunk-verdant",
+      "destination": "/templates/futuristic-solarpunk",
+      "permanent": true
     }
   ],
   "headers": [
