@@ -25,6 +25,16 @@
       "source": "/blog/cara-membuat-presentasi-menarik",
       "destination": "/blog/presentation-design-tips",
       "permanent": true
+    },
+    {
+      "source": "/templates/futuristic-hud-voidlab",
+      "destination": "/templates/futuristic-glitch",
+      "permanent": true
+    },
+    {
+      "source": "/templates/futuristic-glitch-voidlab",
+      "destination": "/templates/category/tech",
+      "permanent": true
     }
   ],
   "headers": [
