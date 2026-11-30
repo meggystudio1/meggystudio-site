@@ -65,6 +65,21 @@
       "source": "/templates/futuristic-solarpunk-verdant",
       "destination": "/templates/futuristic-solarpunk",
       "permanent": true
+    },
+    {
+      "source": "/templates/pet-shop-paw-pals",
+      "destination": "/templates/pet-shop",
+      "permanent": true
+    },
+    {
+      "source": "/templates/e-commerce-snapcart",
+      "destination": "/templates/e-commerce",
+      "permanent": true
+    },
+    {
+      "source": "/templates/saas-dark-klyro",
+      "destination": "/templates/saas-dark",
+      "permanent": true
     }
   ],
   "headers": [
