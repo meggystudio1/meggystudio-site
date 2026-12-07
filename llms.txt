@@ -240,3 +240,6 @@ Key facts:
 - [How to Export PowerPoint to Video (MP4) With Morph and Timings](https://meggystudio.com/blog/how-to-export-powerpoint-to-video): Turn a PowerPoint deck into an MP4: the Create a Video steps, which quality to choose, how to set timings per slide, and what happens to Morph, audio and embedded videos.
 - [How to Use Presenter View in PowerPoint (Notes, Timer, Shortcuts)](https://meggystudio.com/blog/how-to-use-presenter-view-powerpoint): See your notes, the next slide and a timer while the audience sees only your slides. How to turn on Presenter View, fix the wrong screen problem, and the keyboard shortcuts worth knowing.
 - [PowerPoint Slide Size: Dimensions in Pixels, Inches and cm](https://meggystudio.com/blog/powerpoint-slide-size): Standard PowerPoint slide dimensions in inches, centimetres and pixels, how to change slide size without stretching your layout, and the right sizes for screens, LED walls, social posts and print.
+
+## Markdown versions
+Every template page and collection page has a Markdown copy: add .md to the page address, for example https://meggystudio.com/templates/corporate.md or https://meggystudio.com/collections/startup-pitch-deck-templates.md
