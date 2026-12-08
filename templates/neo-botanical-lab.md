@@ -37,9 +37,8 @@ Neo-Botanical Lab includes problem and solution, market size, pricing, roadmap, 
 Biotech and agritech startups, plant and wellness brands, research labs, sustainability reports, science fairs, investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/6682v1gdlp04
+- Payhip: https://payhip.com/b/nsOZd
 
 ## FAQ
 **Do I need to install any fonts?**

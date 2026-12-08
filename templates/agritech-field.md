@@ -41,6 +41,7 @@ Agritech startups, smart farming, food and agriculture companies, sustainability
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/503d9m1exm1m
 - Payhip: https://payhip.com/b/FsErQ
+- Gumroad: https://meggystudio.gumroad.com/l/jbldrv?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

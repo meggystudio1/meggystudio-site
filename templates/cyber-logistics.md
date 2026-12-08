@@ -37,9 +37,8 @@ Cyber Logistics includes problem and solution, market size, pricing, roadmap, ti
 Logistics and freight companies, supply chain and warehouse tech, e-commerce fulfilment, delivery startups, ops dashboards, investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/vm51n9wkwr8v
+- Payhip: https://payhip.com/b/ivq9e
 
 ## FAQ
 **Do I need to install any fonts?**

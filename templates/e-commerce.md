@@ -41,6 +41,7 @@ Online shops, marketplaces, D2C brands, flash sale campaigns, retail startups, e
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/5w5x8910r5my
 - Payhip: https://payhip.com/b/0k9o6
+- Gumroad: https://meggystudio.gumroad.com/l/puevqg?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

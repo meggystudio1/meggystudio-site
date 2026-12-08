@@ -41,6 +41,7 @@ Tech startups, AI and SaaS, cybersecurity, gaming, space and science talks, inno
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/m8632vx9vq9k
 - Payhip: https://payhip.com/b/CjlH6
+- Gumroad: https://meggystudio.gumroad.com/l/kgszclq?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

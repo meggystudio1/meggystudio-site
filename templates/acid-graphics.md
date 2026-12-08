@@ -40,6 +40,7 @@ Music festivals and raves, club nights, streetwear and merch drops, youth and Ge
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/0vd5l82y5yr0
 - Payhip: https://payhip.com/b/lU7M9
+- Gumroad: https://meggystudio.gumroad.com/l/lfxbtl?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

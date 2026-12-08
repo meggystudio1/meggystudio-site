@@ -41,6 +41,7 @@ Creative studios and agencies, music and nightlife, fashion and beauty brands, e
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/1dg4zx11x9r7
 - Payhip: https://payhip.com/b/Kwi1c
+- Gumroad: https://meggystudio.gumroad.com/l/ivdlw?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

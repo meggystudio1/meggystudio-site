@@ -40,6 +40,7 @@ Product launches and drops, fashion and jewelry brands, tech and gadget startups
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/g2q8w11v68y8
 - Payhip: https://payhip.com/b/vfnj5
+- Gumroad: https://meggystudio.gumroad.com/l/ykuyutp?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

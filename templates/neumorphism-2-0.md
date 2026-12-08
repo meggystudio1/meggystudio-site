@@ -37,9 +37,8 @@ Neumorphism 2.0 includes problem and solution, market size, pricing, roadmap, ti
 App and SaaS startups, smart home and IoT products, UI and product designers, design system reviews, investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/0jp4er11m5o1
+- Payhip: https://payhip.com/b/2cRB8
 
 ## FAQ
 **Do I need to install any fonts?**

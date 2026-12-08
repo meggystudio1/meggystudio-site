@@ -41,6 +41,7 @@ Tech and space startups, creative agencies, magazines and media, research talks,
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/1lgyw30gw2ln
 - Payhip: https://payhip.com/b/hB5Ck
+- Gumroad: https://meggystudio.gumroad.com/l/skvytk?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

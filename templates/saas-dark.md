@@ -41,6 +41,7 @@ SaaS and AI startups, automation tools, product launches, investor pitches, B2B 
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/py9mo92pkdzl
 - Payhip: https://payhip.com/b/4FKHf
+- Gumroad: https://meggystudio.gumroad.com/l/txguud?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

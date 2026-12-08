@@ -41,6 +41,7 @@ Clean energy and climate startups, sustainability reports, green architecture, s
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/dv037kdgxx7m
 - Payhip: https://payhip.com/b/zbEus
+- Gumroad: https://meggystudio.gumroad.com/l/xwwebz?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

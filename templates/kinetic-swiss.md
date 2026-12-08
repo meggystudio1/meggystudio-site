@@ -37,9 +37,8 @@ Kinetic Swiss includes problem and solution, market size, pricing, roadmap, time
 Design studios and agencies, architecture firms, branding and type projects, portfolio reviews, creative pitches, art schools.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/6q2jpxrp5q2m
+- Payhip: https://payhip.com/b/Agvm6
 
 ## FAQ
 **Do I need to install any fonts?**

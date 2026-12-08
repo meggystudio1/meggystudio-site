@@ -41,6 +41,7 @@ Pet shops, groomers, vets and clinics, pet food brands, pet care startups, adopt
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/7xl9k6g112lo
 - Payhip: https://payhip.com/b/Lx5QY
+- Gumroad: https://meggystudio.gumroad.com/l/ibdzexu?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**
