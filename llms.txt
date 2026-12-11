@@ -1,9 +1,9 @@
 # MEGGYSTUDIO
 
-> MEGGYSTUDIO (Meggy Studio, https://meggystudio.com) makes PowerPoint pitch deck templates. There are 122 templates. Each one has 50 unique slide layouts, Morph transitions already set up, fonts that come with Microsoft Office or Windows (no installs), and a fully editable 16:9 PPTX file. Templates are sold on Lynk.id, Payhip, Gumroad.
+> MEGGYSTUDIO (Meggy Studio, https://meggystudio.com) makes PowerPoint pitch deck templates. There are 125 templates. Each one has 50 unique slide layouts, Morph transitions already set up, fonts that come with Microsoft Office or Windows (no installs), and a fully editable 16:9 PPTX file. Templates are sold on Lynk.id, Payhip, Gumroad.
 
 Key facts:
-- 122 PowerPoint templates across 5 categories: Business, Tech, Gaming, Entertainment, Lifestyle
+- 125 PowerPoint templates across 5 categories: Business, Tech, Gaming, Entertainment, Lifestyle
 - Every template: 50 slides, 16:9 widescreen PPTX, Morph transitions (PowerPoint 2019, 2021 and Microsoft 365), editable text, charts, shapes and colours
 - Instant download after a one-time payment
 - Every template page shows real slides from the deck and links to each store: https://meggystudio.com/templates/<template-id>
@@ -17,29 +17,29 @@ Key facts:
 - [Where to buy](https://meggystudio.com/#buy): Lynk.id, Payhip, Gumroad
 
 ## Categories
-- [Business templates](https://meggystudio.com/templates/category/business): 26 templates
-- [Tech templates](https://meggystudio.com/templates/category/tech): 29 templates
+- [Business templates](https://meggystudio.com/templates/category/business): 27 templates
+- [Tech templates](https://meggystudio.com/templates/category/tech): 30 templates
 - [Gaming templates](https://meggystudio.com/templates/category/gaming): 6 templates
 - [Entertainment templates](https://meggystudio.com/templates/category/entertainment): 16 templates
-- [Lifestyle templates](https://meggystudio.com/templates/category/lifestyle): 45 templates
+- [Lifestyle templates](https://meggystudio.com/templates/category/lifestyle): 46 templates
 
 ## Find templates by slide type
 - [All slide types](https://meggystudio.com/templates/slides)
-- [Templates with problem and solution slides](https://meggystudio.com/templates/slides/problem-and-solution): 59 templates
-- [Templates with market size slides](https://meggystudio.com/templates/slides/market-size): 44 templates
-- [Templates with pricing slides](https://meggystudio.com/templates/slides/pricing): 76 templates
-- [Templates with roadmap slides](https://meggystudio.com/templates/slides/roadmap): 82 templates
-- [Templates with timeline slides](https://meggystudio.com/templates/slides/timeline): 74 templates
-- [Templates with team slides](https://meggystudio.com/templates/slides/team): 87 templates
-- [Templates with charts and data slides](https://meggystudio.com/templates/slides/charts-and-data): 71 templates
-- [Templates with comparison slides](https://meggystudio.com/templates/slides/comparison): 52 templates
-- [Templates with case study slides](https://meggystudio.com/templates/slides/case-study): 46 templates
-- [Templates with testimonials and reviews slides](https://meggystudio.com/templates/slides/testimonials): 80 templates
-- [Templates with laptop and phone mockups slides](https://meggystudio.com/templates/slides/device-mockups): 111 templates
-- [Templates with process slides](https://meggystudio.com/templates/slides/process): 85 templates
-- [Templates with faq slides](https://meggystudio.com/templates/slides/faq): 66 templates
-- [Templates with budget and funding slides](https://meggystudio.com/templates/slides/budget-and-funding): 74 templates
-- [Templates with contact slides](https://meggystudio.com/templates/slides/contact): 115 templates
+- [Templates with problem and solution slides](https://meggystudio.com/templates/slides/problem-and-solution): 62 templates
+- [Templates with market size slides](https://meggystudio.com/templates/slides/market-size): 47 templates
+- [Templates with pricing slides](https://meggystudio.com/templates/slides/pricing): 79 templates
+- [Templates with roadmap slides](https://meggystudio.com/templates/slides/roadmap): 85 templates
+- [Templates with timeline slides](https://meggystudio.com/templates/slides/timeline): 77 templates
+- [Templates with team slides](https://meggystudio.com/templates/slides/team): 90 templates
+- [Templates with charts and data slides](https://meggystudio.com/templates/slides/charts-and-data): 74 templates
+- [Templates with comparison slides](https://meggystudio.com/templates/slides/comparison): 55 templates
+- [Templates with case study slides](https://meggystudio.com/templates/slides/case-study): 49 templates
+- [Templates with testimonials and reviews slides](https://meggystudio.com/templates/slides/testimonials): 83 templates
+- [Templates with laptop and phone mockups slides](https://meggystudio.com/templates/slides/device-mockups): 114 templates
+- [Templates with process slides](https://meggystudio.com/templates/slides/process): 88 templates
+- [Templates with faq slides](https://meggystudio.com/templates/slides/faq): 69 templates
+- [Templates with budget and funding slides](https://meggystudio.com/templates/slides/budget-and-funding): 77 templates
+- [Templates with contact slides](https://meggystudio.com/templates/slides/contact): 118 templates
 
 ## Collections
 - [Startup Pitch Deck Templates for PowerPoint](https://meggystudio.com/collections/startup-pitch-deck-templates): Startup pitch decks
@@ -77,6 +77,7 @@ Key facts:
 - [Liquid Glass](https://meggystudio.com/templates/liquid-glass): Soft light, glass spheres and calm whitespace. A clean, modern look for consultancies, agencies and product teams. Mood: Light, Minimal, 3D. Includes problem and solution, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, contact slides.
 - [Neo-Brutalism Modern](https://meggystudio.com/templates/neo-brutalism-modern): A loud neo-brutalist deck with thick borders, hard shadows, stickers and cutouts. Great for bold brands, startups and creative agencies. Mood: Light, Bold, Playful. Includes pricing, team, comparison, laptop and phone mockups, contact slides.
 - [Newspaper Headline](https://meggystudio.com/templates/newspaper-headline): A newspaper front-page deck with bold headlines, print columns and halftone photos. Great for media brands, PR agencies and storytelling pitches. Mood: Light, Bold, Photo. Includes laptop and phone mockups, contact slides.
+- [Orbital Port](https://meggystudio.com/templates/orbital-port): A brutalist infrastructure deck with concrete textures, black spec panels, hazard yellow blocks and giant condensed headlines. Great for construction, engineering, logistics and industrial pitches. Mood: Bold, Photo, Futuristic. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 - [Paper-Tech & E-Ink](https://meggystudio.com/templates/paper-tech-e-ink): A calm paper deck with e-ink readers, grid notebooks, paper clips and crisp typewriter type. Great for startups, SaaS, productivity apps and minimal brands. Mood: Light, Clean, Startup. Includes problem and solution, market size, roadmap, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 - [Real Estate](https://meggystudio.com/templates/real-estate): A calm green real estate deck with home photos, floor plans and price tables. Great for developers, agents, property launches and investor brochures. Mood: Light, Elegant, Photo. Includes pricing, team, comparison, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 - [Sustainability Day](https://meggystudio.com/templates/sustainability-day): A corporate sustainability deck for climate goals, clean energy and responsible growth. Great for companies, NGOs and green energy brands. Mood: Light, Clean, Photo. Includes problem and solution, timeline, team, laptop and phone mockups, process, contact slides.
@@ -103,6 +104,7 @@ Key facts:
 - [SaaS Aurora](https://meggystudio.com/templates/saas-aurora): A dark SaaS deck with aurora gradients, glass dashboards and product UI. Great for software startups, product launches and investor pitches. Mood: Dark, Futuristic, Startup. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding slides.
 - [SaaS Dark](https://meggystudio.com/templates/saas-dark): A dark SaaS deck with lime accents, product stats and automation flows. Great for SaaS and AI tools, B2B sales decks and investor pitches. Mood: Dark, Startup, Clean. Includes problem and solution, pricing, roadmap, timeline, team, charts and data, testimonials and reviews, laptop and phone mockups, FAQ, budget and funding, contact slides.
 - [Science Lab](https://meggystudio.com/templates/science-lab): A science project deck in black with a blue to green glow, bento cards, DNA and molecule art. Great for research labs, biotech startups, school science projects and thesis defenses. Mood: Dark, Futuristic, Photo. Includes problem and solution, market size, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, budget and funding, contact slides.
+- [Singularity](https://meggystudio.com/templates/singularity): A dark spacetime deck with black hole light, gravity-well grids, orbit HUDs and glowing orange data. Great for deep tech, AI, space and research startups. Mood: Dark, Futuristic, Bold. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 - [Smart Home Dashboard](https://meggystudio.com/templates/smart-home-dashboard): A smart home deck styled like a calm app dashboard, with device cards, energy charts and phone screens. Great for IoT startups, property tech and app launches. Mood: Dark, Clean, Startup. Includes laptop and phone mockups, contact slides.
 - [Solar Flare & Eclipse](https://meggystudio.com/templates/solar-flare-eclipse): A warm cosmic deck with a glowing eclipse, corona rays, solar flares and a golden horizon. Great for energy, fintech, climate and premium brands. Mood: Dark, Elegant, Futuristic. Includes problem and solution, market size, pricing, roadmap, team, charts and data, comparison, case study, testimonials and reviews, process, FAQ, budget and funding, contact slides.
 - [Sonar Pulse](https://meggystudio.com/templates/sonar-pulse): A deep-ocean sonar deck with radar sweeps, contour maps, isometric seabed renders and glowing data panels. Great for deep tech, data, research and marine startups. Mood: Dark, Futuristic, Startup. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
@@ -142,6 +144,7 @@ Key facts:
 
 ## Lifestyle templates
 - [Ancient Egypt](https://meggystudio.com/templates/ancient-egypt): A golden Ancient Egypt deck with papyrus textures, hieroglyph borders and temple photos. Great for history projects, museums, travel and luxury brands. Mood: Dark, Elegant, Photo. Includes problem and solution, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
+- [Astral Cipher](https://meggystudio.com/templates/astral-cipher): A navy and gold celestial deck with star charts, arch frames, orbit medallions and Roman numeral chapters. Great for wellness, astrology, luxury, publishing and creative pitches. Mood: Dark, Elegant, Photo. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 - [Autumn Harvest](https://meggystudio.com/templates/autumn-harvest): A warm autumn deck with pumpkins, maple tones, pies and orchard photos. Great for bakeries, farmers markets, fall events and seasonal menus. Mood: Light, Elegant, Photo. Includes market size, pricing, roadmap, timeline, team, charts and data, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 - [Badminton Smash Court](https://meggystudio.com/templates/badminton-smash-court): A court-blue badminton deck with brackets, shot maps and scoreboards. Great for badminton clubs, academies, tournaments and racket brands. Mood: Dark, Sport, Clean. Includes roadmap, laptop and phone mockups, budget and funding, contact slides.
 - [Baseball Gameday](https://meggystudio.com/templates/baseball-gameday): A classic navy-and-red ballpark deck with pennants, line scores and spray charts. Great for baseball and softball clubs, leagues and fan events. Mood: Light, Sport, Bold. Includes roadmap, timeline, laptop and phone mockups, budget and funding, contact slides.
