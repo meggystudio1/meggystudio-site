@@ -37,9 +37,8 @@ Obsidian Kintsugi includes problem and solution, market size, pricing, roadmap, 
 Luxury and premium brands, art and craft studios, beauty and fashion, jewelry and design, investor pitches with a story of resilience.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/l35n9gye5lw7
+- Payhip: https://payhip.com/b/q7lim
 
 ## FAQ
 **Do I need to install any fonts?**

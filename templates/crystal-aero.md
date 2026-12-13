@@ -37,9 +37,8 @@ Crystal Aero includes problem and solution, market size, pricing, roadmap, timel
 Green tech and climate startups, sustainability reports, smart home and IoT products, wellness and water brands, investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/w68d7yj7vp6o
+- Payhip: https://payhip.com/b/4bExr
 
 ## FAQ
 **Do I need to install any fonts?**

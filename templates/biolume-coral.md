@@ -37,9 +37,8 @@ Biolume Coral includes problem and solution, market size, pricing, roadmap, time
 Marine and ocean projects, biotech and science, wellness brands, data dashboards, creative tech startups.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/vko4p3j3kyyz
+- Payhip: https://payhip.com/b/S1CpT
 
 ## FAQ
 **Do I need to install any fonts?**

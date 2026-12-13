@@ -37,9 +37,8 @@ Solar Sail Origami includes problem and solution, market size, pricing, roadmap,
 Space and aerospace startups, engineering firms, deep tech, product launches, investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/0jw9yq2odoo8
+- Payhip: https://payhip.com/b/5gnw4
 
 ## FAQ
 **Do I need to install any fonts?**

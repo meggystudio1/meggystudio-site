@@ -37,9 +37,8 @@ Singularity includes problem and solution, market size, pricing, roadmap, timeli
 Deep tech and AI startups, space and astronomy projects, research labs, data and analytics teams, investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/29o8p1nwqzwq
+- Payhip: https://payhip.com/b/t8Lw5
 
 ## FAQ
 **Do I need to install any fonts?**

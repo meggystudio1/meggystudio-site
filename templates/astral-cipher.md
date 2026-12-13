@@ -37,9 +37,8 @@ Astral Cipher includes problem and solution, market size, pricing, roadmap, time
 Wellness and astrology brands, luxury and lifestyle products, publishing and editorial, creative studios, event and brand launches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/xoxle31kmqj1
+- Payhip: https://payhip.com/b/gpjhw
 
 ## FAQ
 **Do I need to install any fonts?**

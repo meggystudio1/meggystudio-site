@@ -37,9 +37,8 @@ Orbital Port includes problem and solution, market size, pricing, roadmap, timel
 Construction and engineering firms, infrastructure and energy projects, logistics and industrial tech, real estate developers, investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/81n7wklwzkn1
+- Payhip: https://payhip.com/b/1X6CM
 
 ## FAQ
 **Do I need to install any fonts?**

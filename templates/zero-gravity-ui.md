@@ -37,9 +37,8 @@ Zero-Gravity UI includes problem and solution, market size, pricing, roadmap, ti
 Premium tech and SaaS, design and architecture studios, luxury and lifestyle products, spatial and XR startups, investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/v91el6y32l1p
+- Payhip: https://payhip.com/b/sp8RL
 
 ## FAQ
 **Do I need to install any fonts?**
