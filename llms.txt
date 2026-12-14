@@ -1,9 +1,9 @@
 # MEGGYSTUDIO
 
-> MEGGYSTUDIO (Meggy Studio, https://meggystudio.com) makes PowerPoint pitch deck templates. There are 152 templates. Each one has 50 unique slide layouts, Morph transitions already set up, fonts that come with Microsoft Office or Windows (no installs), and a fully editable 16:9 PPTX file. Templates are sold on Lynk.id, Payhip, Gumroad.
+> MEGGYSTUDIO (Meggy Studio, https://meggystudio.com) makes PowerPoint pitch deck templates. There are 160 templates. Each one has 50 unique slide layouts, Morph transitions already set up, fonts that come with Microsoft Office or Windows (no installs), and a fully editable 16:9 PPTX file. Templates are sold on Lynk.id, Payhip, Gumroad.
 
 Key facts:
-- 152 PowerPoint templates across 5 categories: Business, Tech, Gaming, Entertainment, Lifestyle
+- 160 PowerPoint templates across 5 categories: Business, Tech, Gaming, Entertainment, Lifestyle
 - Every template: 50 slides, 16:9 widescreen PPTX, Morph transitions (PowerPoint 2019, 2021 and Microsoft 365), editable text, charts, shapes and colours
 - Instant download after a one-time payment
 - Every template page shows real slides from the deck and links to each store: https://meggystudio.com/templates/<template-id>
@@ -19,27 +19,27 @@ Key facts:
 ## Categories
 - [Business templates](https://meggystudio.com/templates/category/business): 39 templates
 - [Tech templates](https://meggystudio.com/templates/category/tech): 40 templates
-- [Gaming templates](https://meggystudio.com/templates/category/gaming): 6 templates
+- [Gaming templates](https://meggystudio.com/templates/category/gaming): 14 templates
 - [Entertainment templates](https://meggystudio.com/templates/category/entertainment): 17 templates
 - [Lifestyle templates](https://meggystudio.com/templates/category/lifestyle): 50 templates
 
 ## Find templates by slide type
 - [All slide types](https://meggystudio.com/templates/slides)
-- [Templates with problem and solution slides](https://meggystudio.com/templates/slides/problem-and-solution): 89 templates
-- [Templates with market size slides](https://meggystudio.com/templates/slides/market-size): 74 templates
-- [Templates with pricing slides](https://meggystudio.com/templates/slides/pricing): 106 templates
-- [Templates with roadmap slides](https://meggystudio.com/templates/slides/roadmap): 112 templates
-- [Templates with timeline slides](https://meggystudio.com/templates/slides/timeline): 104 templates
-- [Templates with team slides](https://meggystudio.com/templates/slides/team): 117 templates
-- [Templates with charts and data slides](https://meggystudio.com/templates/slides/charts-and-data): 101 templates
-- [Templates with comparison slides](https://meggystudio.com/templates/slides/comparison): 82 templates
-- [Templates with case study slides](https://meggystudio.com/templates/slides/case-study): 76 templates
-- [Templates with testimonials and reviews slides](https://meggystudio.com/templates/slides/testimonials): 110 templates
-- [Templates with laptop and phone mockups slides](https://meggystudio.com/templates/slides/device-mockups): 141 templates
-- [Templates with process slides](https://meggystudio.com/templates/slides/process): 115 templates
-- [Templates with faq slides](https://meggystudio.com/templates/slides/faq): 96 templates
-- [Templates with budget and funding slides](https://meggystudio.com/templates/slides/budget-and-funding): 104 templates
-- [Templates with contact slides](https://meggystudio.com/templates/slides/contact): 145 templates
+- [Templates with problem and solution slides](https://meggystudio.com/templates/slides/problem-and-solution): 97 templates
+- [Templates with market size slides](https://meggystudio.com/templates/slides/market-size): 82 templates
+- [Templates with pricing slides](https://meggystudio.com/templates/slides/pricing): 114 templates
+- [Templates with roadmap slides](https://meggystudio.com/templates/slides/roadmap): 120 templates
+- [Templates with timeline slides](https://meggystudio.com/templates/slides/timeline): 112 templates
+- [Templates with team slides](https://meggystudio.com/templates/slides/team): 125 templates
+- [Templates with charts and data slides](https://meggystudio.com/templates/slides/charts-and-data): 109 templates
+- [Templates with comparison slides](https://meggystudio.com/templates/slides/comparison): 90 templates
+- [Templates with case study slides](https://meggystudio.com/templates/slides/case-study): 84 templates
+- [Templates with testimonials and reviews slides](https://meggystudio.com/templates/slides/testimonials): 118 templates
+- [Templates with laptop and phone mockups slides](https://meggystudio.com/templates/slides/device-mockups): 149 templates
+- [Templates with process slides](https://meggystudio.com/templates/slides/process): 123 templates
+- [Templates with faq slides](https://meggystudio.com/templates/slides/faq): 104 templates
+- [Templates with budget and funding slides](https://meggystudio.com/templates/slides/budget-and-funding): 112 templates
+- [Templates with contact slides](https://meggystudio.com/templates/slides/contact): 153 templates
 
 ## Collections
 - [Startup Pitch Deck Templates for PowerPoint](https://meggystudio.com/collections/startup-pitch-deck-templates): Startup pitch decks
@@ -139,11 +139,19 @@ Key facts:
 - [Zero-Gravity UI](https://meggystudio.com/templates/zero-gravity-ui): A calm, weightless deck with floating glass cards, misty horizons, thin type and gold hairlines. Great for premium tech, design studios, architecture and luxury product pitches. Mood: Light, Minimal, Elegant. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 
 ## Gaming templates
+- [Cabinet Glow](https://meggystudio.com/templates/cabinet-glow): A neon arcade hall deck with a marquee header, glowing CRT screens, arcade cabinets, arcade button domes and red, white and green score tickets in hot magenta. Great for arcades, game nights, entertainment venues and event launches. Mood: Dark, Bold, Colorful. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
+- [Capsule Gacha](https://meggystudio.com/templates/capsule-gacha): A playful prize-app deck with glossy capsules, mystery boxes, orange pill buttons, an app bar and a 3D capsule machine in violet. Great for game apps, rewards programs, loyalty campaigns and playful launches. Mood: Playful, Cute, Colorful. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 - [Chess Kingside](https://meggystudio.com/templates/chess-kingside): A strategic chess deck with boards, openings, ratings and tournament ladders. Great for chess clubs, academies, schools and strategy talks. Mood: Dark, Elegant, Clean. Includes roadmap, timeline, laptop and phone mockups, budget and funding, contact slides.
 - [Gaming](https://meggystudio.com/templates/gaming): Brush-stroke reds, game menus and stage counters. Made for esports teams, studios and gaming communities. Mood: Dark, Bold, Playful. Includes problem and solution, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, contact slides.
 - [Medieval Era](https://meggystudio.com/templates/medieval-era): An epic medieval deck with parchment, castles, shields and knightly details. Great for history lessons, fantasy games and bold brand stories. Mood: Dark, Elegant, Bold. Includes timeline, laptop and phone mockups, process, contact slides.
+- [Neon Alley](https://meggystudio.com/templates/neon-alley): A night-street deck with 3D lightbox shop signs hung from metal brackets, neon tube panels, round sign lights and blurred city bokeh. Great for game nights, night markets, events, nightlife and creative brands. Mood: Dark, Photo, Colorful. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
+- [Neon Podium](https://meggystudio.com/templates/neon-podium): A sci-fi showroom deck with chamfered HUD glass panels, glowing ring portals, neon podiums and geometric titles in magenta and violet. Great for game studios, product drops, creative labs and launch events. Mood: Dark, Futuristic, 3D. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
+- [Pinball Tilt](https://meggystudio.com/templates/pinball-tilt): A retro 80s pinball deck with a full pinball machine on a neon sunset grid, score display header, chrome-rimmed inserts, bumpers, flippers, rollover lanes and drop targets. Great for arcades, game launches, events and retro brands. Mood: Dark, Colorful, Bold. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 - [Pixel Art](https://meggystudio.com/templates/pixel-art): A cozy pixel art deck with retro windows, icons and dithered skies. Great for app startups, creative studios and indie game and tech teams. Mood: Pixel, Playful, Colorful. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
+- [Pocket Console](https://meggystudio.com/templates/pocket-console): A gaming deck framed by a cream handheld console on every slide, with a glowing screen, pixel-step panels, 3D pixel icons, level tabs and segmented XP bars in hot pink, cyan and yellow. Great for game studios, esports teams, game launches and playful pitches. Mood: Dark, Pixel, Playful. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 - [Retro Game](https://meggystudio.com/templates/retro-game): Pixel skylines, arcade buttons and cute characters. A playful deck where every section is a new level. Mood: Dark, Playful, Pixel. Includes problem and solution, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, contact slides.
+- [Runner Lane](https://meggystudio.com/templates/runner-lane): A neon runner game deck in deep space blue with glitch titles, glowing lane tiles, chevrons, 3D pixel icons and a glossy controller on the cover. Great for mobile games, app launches, esports and growth reports. Mood: Dark, Futuristic, Colorful. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
+- [Sky Quest](https://meggystudio.com/templates/sky-quest): A bright pixel-sky game deck with a world map cover, navy panels with lime corner brackets, map pins, pixel clouds and chunky italic titles. Great for game launches, events, quests, community programs and youth brands. Mood: Colorful, Pixel, Bold. Includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 - [Steampunk](https://meggystudio.com/templates/steampunk): A brass-and-leather steampunk deck with gears, airships and blueprints. Great for creative agencies, maker projects, game pitches and themed events. Mood: Dark, Bold, Elegant. Includes problem and solution, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 
 ## Entertainment templates
