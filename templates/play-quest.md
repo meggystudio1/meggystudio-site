@@ -1,8 +1,8 @@
-# Sky Quest PowerPoint Template
+# Play Quest PowerPoint Template
 
 > A bright pixel-sky game deck with a world map cover, navy panels with lime corner brackets, map pins, pixel clouds and chunky italic titles, in 50 PowerPoint slides with Morph transitions already set up.
 
-- Page: https://meggystudio.com/templates/sky-quest
+- Page: https://meggystudio.com/templates/play-quest
 - Maker: MEGGYSTUDIO (https://meggystudio.com)
 - Category: Gaming
 - Mood: Colorful, Pixel, Bold
@@ -12,7 +12,7 @@
 - Fonts: come with Microsoft Office or Windows, no installs
 
 ## About
-Sky Quest is a 50-slide PowerPoint template built around a bright pixel sky with clouds, a neon world map, navy panels with lime corner brackets, pixel map pins, 3D pixel icons and chunky italic titles with deep extrusion. Every layout is designed for real content, so it looks great on screen and stays easy to read.
+Play Quest is a 50-slide PowerPoint template built around a bright pixel sky with clouds, a neon world map, navy panels with lime corner brackets, pixel map pins, 3D pixel icons and chunky italic titles with deep extrusion. Every layout is designed for real content, so it looks great on screen and stays easy to read.
 
 ## What's inside
 - 50 unique slides in one 16:9 PPTX file
@@ -24,7 +24,7 @@ Sky Quest is a 50-slide PowerPoint template built around a bright pixel sky with
 - Pricing, roadmap, business model, SWOT, funnel, global reach, big number, goals tracker, data table, checklist, FAQ, partners, quote, key dates calendar, the ask with use of funds, next steps, contact, Q&A and thank you slides
 
 ## Slide types
-Sky Quest includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
+Play Quest includes problem and solution, market size, pricing, roadmap, timeline, team, charts and data, comparison, case study, testimonials and reviews, laptop and phone mockups, process, FAQ, budget and funding, contact slides.
 
 ## Why people like it
 - Morph-ready: smooth, cinematic transitions in PowerPoint 2019, 2021 and Microsoft 365

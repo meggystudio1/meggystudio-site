@@ -2,6 +2,11 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/templates/sky-quest",
+      "destination": "/templates/play-quest",
+      "permanent": true
+    },
+    {
       "source": "/templates/earth-day-2027",
       "destination": "/templates/earth-day",
       "permanent": true
