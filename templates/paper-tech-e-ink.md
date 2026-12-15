@@ -40,6 +40,7 @@ Productivity and note apps, SaaS startups, investor pitch decks, writing and pub
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/em89eyjd582z
 - Payhip: https://payhip.com/b/zhvnC
+- Gumroad: https://meggystudio.gumroad.com/l/geynb?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

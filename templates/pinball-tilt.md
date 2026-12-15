@@ -37,9 +37,8 @@ Pinball Tilt includes problem and solution, market size, pricing, roadmap, timel
 Arcades and game bars, game launches, events, retro and 80s themed brands, entertainment pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/x2xkpwvvyx9g
+- Payhip: https://payhip.com/b/sRMAO
 
 ## FAQ
 **Do I need to install any fonts?**

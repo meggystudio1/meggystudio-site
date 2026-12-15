@@ -37,9 +37,8 @@ Gyro Inertial includes problem and solution, market size, pricing, roadmap, time
 Engineering and hardware teams, drones and mobility, aerospace, robotics, precision product launches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/7ne2ylo65674
+- Payhip: https://payhip.com/b/lrPyO
 
 ## FAQ
 **Do I need to install any fonts?**

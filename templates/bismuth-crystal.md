@@ -37,9 +37,8 @@ Bismuth Crystal includes problem and solution, market size, pricing, roadmap, ti
 Creative and design studios, gaming, fashion and streetwear, music and art, bold brand launches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/10egnd7x9lkg
+- Payhip: https://payhip.com/b/nBQJ8
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -37,9 +37,8 @@ Capsule Gacha includes problem and solution, market size, pricing, roadmap, time
 Game apps, rewards and loyalty programs, gacha and prize campaigns, toy and collectible brands, playful launches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/0we5q7ow7qed
+- Payhip: https://payhip.com/b/1XP2d
 
 ## FAQ
 **Do I need to install any fonts?**

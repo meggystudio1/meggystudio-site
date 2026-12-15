@@ -37,9 +37,8 @@ Stratosphere Flare includes problem and solution, market size, pricing, roadmap,
 Aerospace and space tech, climate and weather data, defense and security tech, data platforms, bold investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/yvxz4jr5vp90
+- Payhip: https://payhip.com/b/MXqz1
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -39,6 +39,7 @@ Marine and ocean projects, biotech and science, wellness brands, data dashboards
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/vko4p3j3kyyz
 - Payhip: https://payhip.com/b/S1CpT
+- Gumroad: https://meggystudio.gumroad.com/l/dkcazg?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

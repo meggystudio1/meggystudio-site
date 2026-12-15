@@ -37,9 +37,8 @@ Play Quest includes problem and solution, market size, pricing, roadmap, timelin
 Game launches, tournaments, events, quests and challenges, community programs and youth brands.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/01e9y8mkjvqq
+- Payhip: https://payhip.com/b/iD5XG
 
 ## FAQ
 **Do I need to install any fonts?**

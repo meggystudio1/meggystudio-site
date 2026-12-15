@@ -37,9 +37,8 @@ Precision Monolith includes problem and solution, market size, pricing, roadmap,
 Logistics and supply chain, infrastructure and construction, industrial and hardware tech, B2B SaaS, engineering-led startup pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/dnj9737vzv1x
+- Payhip: https://payhip.com/b/5rOzE
 
 ## FAQ
 **Do I need to install any fonts?**

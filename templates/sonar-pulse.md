@@ -39,6 +39,7 @@ Deep tech and data startups, marine and ocean research, defence and navigation t
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/8d4k358xen10
 - Payhip: https://payhip.com/b/apW89
+- Gumroad: https://meggystudio.gumroad.com/l/uylypu?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

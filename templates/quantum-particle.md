@@ -40,6 +40,7 @@ Deep tech and quantum startups, AI companies, research labs and universities, sc
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/dxnqgm473z6m
 - Payhip: https://payhip.com/b/FCi0Q
+- Gumroad: https://meggystudio.gumroad.com/l/reualb?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

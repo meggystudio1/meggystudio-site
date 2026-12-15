@@ -37,9 +37,8 @@ Magnetic Levitation includes problem and solution, market size, pricing, roadmap
 Mobility and transport, rail and infrastructure, engineering teams, SaaS and dashboards, clean tech and minimal corporate pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/0pelj4999x0p
+- Payhip: https://payhip.com/b/fF7qM
 
 ## FAQ
 **Do I need to install any fonts?**

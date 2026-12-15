@@ -40,6 +40,7 @@ Beauty and cosmetics brands, holographic and iridescent products, fashion and ac
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/vr8egmn4j9lm
 - Payhip: https://payhip.com/b/9UfV1
+- Gumroad: https://meggystudio.gumroad.com/l/yurtp?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -37,9 +37,8 @@ Chromatic Caustics includes problem and solution, market size, pricing, roadmap,
 Design and creative studios, beauty and wellness brands, lighting and interiors, architecture, calm premium brand pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/jgxe18o9nw4z
+- Payhip: https://payhip.com/b/MiTum
 
 ## FAQ
 **Do I need to install any fonts?**

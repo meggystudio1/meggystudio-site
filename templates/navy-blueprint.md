@@ -37,9 +37,8 @@ Navy Blueprint includes problem and solution, market size, pricing, roadmap, tim
 Business plans, consulting and professional services, small business growth, investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/opxwn2w40gnl
+- Payhip: https://payhip.com/b/CU85w
 
 ## FAQ
 **Do I need to install any fonts?**

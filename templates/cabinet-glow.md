@@ -37,9 +37,8 @@ Cabinet Glow includes problem and solution, market size, pricing, roadmap, timel
 Arcades and game centers, game nights, entertainment venues, event countdowns and launches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/nzepk4k10pxd
+- Payhip: https://payhip.com/b/lL9TA
 
 ## FAQ
 **Do I need to install any fonts?**

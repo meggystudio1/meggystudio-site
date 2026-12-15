@@ -39,6 +39,7 @@ Logistics and freight companies, supply chain and warehouse tech, e-commerce ful
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/vm51n9wkwr8v
 - Payhip: https://payhip.com/b/ivq9e
+- Gumroad: https://meggystudio.gumroad.com/l/pfsqnsc?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -37,9 +37,8 @@ Aurora Ledger includes problem and solution, market size, pricing, roadmap, time
 Investor updates, private equity and venture funds, fintech, annual and quarterly reports.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/5kegdzpg06en
+- Payhip: https://payhip.com/b/H1cOj
 
 ## FAQ
 **Do I need to install any fonts?**

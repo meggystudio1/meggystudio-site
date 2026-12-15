@@ -39,6 +39,7 @@ Green tech and climate startups, sustainability reports, smart home and IoT prod
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/w68d7yj7vp6o
 - Payhip: https://payhip.com/b/4bExr
+- Gumroad: https://meggystudio.gumroad.com/l/yjhhnk?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

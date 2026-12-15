@@ -39,6 +39,7 @@ Design studios and agencies, architecture firms, branding and type projects, por
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/6q2jpxrp5q2m
 - Payhip: https://payhip.com/b/Agvm6
+- Gumroad: https://meggystudio.gumroad.com/l/awcuyr?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

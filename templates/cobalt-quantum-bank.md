@@ -37,9 +37,8 @@ Cobalt Quantum Bank includes problem and solution, market size, pricing, roadmap
 Fintech and digital banks, wealth and asset management, insurance, cybersecurity, any pitch that has to feel safe and trusted.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/wgx50pgqeq3e
+- Payhip: https://payhip.com/b/bh5z0
 
 ## FAQ
 **Do I need to install any fonts?**

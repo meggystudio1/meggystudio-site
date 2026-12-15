@@ -40,6 +40,7 @@ Sensor and IoT startups, energy and building tech, security and monitoring, rese
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/yk8ye3kozq9q
 - Payhip: https://payhip.com/b/9uOAf
+- Gumroad: https://meggystudio.gumroad.com/l/msudh?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

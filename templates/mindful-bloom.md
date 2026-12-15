@@ -37,9 +37,8 @@ Mindful Bloom includes problem and solution, market size, pricing, roadmap, time
 Mental health and wellness apps, coaching, yoga and meditation studios, self-care brands, wellbeing reports.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/75ekv677vk05
+- Payhip: https://payhip.com/b/VsGTp
 
 ## FAQ
 **Do I need to install any fonts?**

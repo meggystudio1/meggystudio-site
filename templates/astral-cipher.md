@@ -39,6 +39,7 @@ Wellness and astrology brands, luxury and lifestyle products, publishing and edi
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/xoxle31kmqj1
 - Payhip: https://payhip.com/b/gpjhw
+- Gumroad: https://meggystudio.gumroad.com/l/bunzhe?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

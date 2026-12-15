@@ -37,9 +37,8 @@ Heliostat Array includes problem and solution, market size, pricing, roadmap, ti
 Clean energy and solar, climate tech, infrastructure funds, luxury and premium brands, investor pitches that need a golden finish.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/1pe1rnjg4exj
+- Payhip: https://payhip.com/b/LyFWr
 
 ## FAQ
 **Do I need to install any fonts?**

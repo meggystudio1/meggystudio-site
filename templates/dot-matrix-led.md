@@ -40,6 +40,7 @@ Audio and music gear brands, gadget launches, DJs and music events, hardware sta
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/639zqmmelpk7
 - Payhip: https://payhip.com/b/PKDf9
+- Gumroad: https://meggystudio.gumroad.com/l/aeexel?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

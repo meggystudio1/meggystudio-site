@@ -37,9 +37,8 @@ Aero Biomimetic includes problem and solution, market size, pricing, roadmap, ti
 Mobility and aviation, sustainability brands, engineering and product design, clean tech, minimal corporate pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/wwx0p64pdzro
+- Payhip: https://payhip.com/b/Jkdjh
 
 ## FAQ
 **Do I need to install any fonts?**

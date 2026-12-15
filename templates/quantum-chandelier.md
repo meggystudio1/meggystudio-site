@@ -37,9 +37,8 @@ Quantum Chandelier includes problem and solution, market size, pricing, roadmap,
 Deep tech and quantum startups, research labs, fintech, engineering firms, premium tech investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/mnxq6m91w3d1
+- Payhip: https://payhip.com/b/lZAfa
 
 ## FAQ
 **Do I need to install any fonts?**

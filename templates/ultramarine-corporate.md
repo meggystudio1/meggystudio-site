@@ -37,9 +37,8 @@ Ultramarine Corporate includes problem and solution, market size, pricing, roadm
 Company profiles, annual reviews, consulting firms, corporate strategy, B2B sales decks.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/z5xplo6qy898
+- Payhip: https://payhip.com/b/SXiIO
 
 ## FAQ
 **Do I need to install any fonts?**

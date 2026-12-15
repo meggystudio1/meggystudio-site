@@ -39,6 +39,7 @@ Deep tech and AI startups, space and astronomy projects, research labs, data and
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/29o8p1nwqzwq
 - Payhip: https://payhip.com/b/t8Lw5
+- Gumroad: https://meggystudio.gumroad.com/l/egcdq?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

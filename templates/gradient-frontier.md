@@ -37,9 +37,8 @@ Gradient Frontier includes problem and solution, market size, pricing, roadmap, 
 Tech companies, SaaS and platforms, product launches, innovation and digital transformation.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/zqxdv7qpj143
+- Payhip: https://payhip.com/b/wN3hc
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -40,6 +40,7 @@ Museums and galleries, cultural and heritage projects, history lessons, tourism 
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/1n60vr0q2kpr
 - Payhip: https://payhip.com/b/tgZOY
+- Gumroad: https://meggystudio.gumroad.com/l/orgjhv?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

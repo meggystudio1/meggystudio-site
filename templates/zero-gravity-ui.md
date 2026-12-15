@@ -39,6 +39,7 @@ Premium tech and SaaS, design and architecture studios, luxury and lifestyle pro
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/v91el6y32l1p
 - Payhip: https://payhip.com/b/sp8RL
+- Gumroad: https://meggystudio.gumroad.com/l/cxsmbq?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

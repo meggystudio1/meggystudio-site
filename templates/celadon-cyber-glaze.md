@@ -37,9 +37,8 @@ Celadon Cyber Glaze includes problem and solution, market size, pricing, roadmap
 Luxury and craft brands, premium hardware, fintech and wealth, heritage brands going digital, premium tech pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/4ge0kj4j5oop
+- Payhip: https://payhip.com/b/8b3RP
 
 ## FAQ
 **Do I need to install any fonts?**

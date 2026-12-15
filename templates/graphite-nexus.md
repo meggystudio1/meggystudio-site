@@ -37,9 +37,8 @@ Graphite Nexus includes problem and solution, market size, pricing, roadmap, tim
 AI and machine learning platforms, data and analytics, developer tools, cybersecurity, deep tech investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/r3kgw0zq1jl9
+- Payhip: https://payhip.com/b/Fy97w
 
 ## FAQ
 **Do I need to install any fonts?**

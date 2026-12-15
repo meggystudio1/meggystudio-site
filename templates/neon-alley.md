@@ -37,9 +37,8 @@ Neon Alley includes problem and solution, market size, pricing, roadmap, timelin
 Game nights, night markets, events and festivals, nightlife venues, creative studios and street brands.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/mwxe0jwggxdw
+- Payhip: https://payhip.com/b/pIcLu
 
 ## FAQ
 **Do I need to install any fonts?**

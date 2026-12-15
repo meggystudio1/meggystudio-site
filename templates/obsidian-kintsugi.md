@@ -39,6 +39,7 @@ Luxury and premium brands, art and craft studios, beauty and fashion, jewelry an
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/l35n9gye5lw7
 - Payhip: https://payhip.com/b/q7lim
+- Gumroad: https://meggystudio.gumroad.com/l/oduvgm?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

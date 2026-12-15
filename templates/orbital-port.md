@@ -39,6 +39,7 @@ Construction and engineering firms, infrastructure and energy projects, logistic
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/81n7wklwzkn1
 - Payhip: https://payhip.com/b/1X6CM
+- Gumroad: https://meggystudio.gumroad.com/l/cxlkwb?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

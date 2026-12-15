@@ -40,6 +40,7 @@ Solar and clean energy, climate tech, fintech and wallet apps, premium brands, s
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/e8op5y2dr66x
 - Payhip: https://payhip.com/b/kIQKy
+- Gumroad: https://meggystudio.gumroad.com/l/dkffnm?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

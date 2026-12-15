@@ -37,9 +37,8 @@ Neon Podium includes problem and solution, market size, pricing, roadmap, timeli
 Game studios, product drops, creative labs, launch events, esports showcases and tech pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/yrx25gd2v8dm
+- Payhip: https://payhip.com/b/GyxL8
 
 ## FAQ
 **Do I need to install any fonts?**

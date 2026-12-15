@@ -39,6 +39,7 @@ App and SaaS startups, smart home and IoT products, UI and product designers, de
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/0jp4er11m5o1
 - Payhip: https://payhip.com/b/2cRB8
+- Gumroad: https://meggystudio.gumroad.com/l/uxwkvb?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**
