@@ -37,9 +37,8 @@ Dark Academia includes problem and solution, market size, pricing, roadmap, time
 Education, publishing, book clubs, museums, libraries, research talks and literary brands.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/57exp3o94d8n
+- Payhip: https://payhip.com/b/Rc50C
 
 ## FAQ
 **Do I need to install any fonts?**

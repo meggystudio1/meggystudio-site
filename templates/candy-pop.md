@@ -37,9 +37,8 @@ Candy Pop includes problem and solution, market size, pricing, roadmap, timeline
 Candy and dessert brands, kids and family products, playful apps, parties and events.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/m5xgypm1zmr0
+- Payhip: https://payhip.com/b/dU1pS
 
 ## FAQ
 **Do I need to install any fonts?**
