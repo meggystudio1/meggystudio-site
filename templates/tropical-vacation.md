@@ -37,9 +37,8 @@ Tropical Vacation includes problem and solution, market size, pricing, roadmap, 
 Travel agencies, resorts and villas, tourism boards, travel creators and holiday campaigns.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/24edkn2d7vvz
+- Payhip: https://payhip.com/b/XNPGM
 
 ## FAQ
 **Do I need to install any fonts?**

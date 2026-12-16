@@ -37,9 +37,8 @@ Postcard includes problem and solution, market size, pricing, roadmap, timeline,
 Travel brands and agencies, tourism, creators and photographers, journals and storytelling.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/8nepz8l27gk3
+- Payhip: https://payhip.com/b/JjeMF
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -37,9 +37,8 @@ Frosted Glass UI includes problem and solution, market size, pricing, roadmap, t
 Apps and SaaS, product launches, UI and design studios, tech startups and pitch decks.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/lgx9l41j5541
+- Payhip: https://payhip.com/b/1K8t0
 
 ## FAQ
 **Do I need to install any fonts?**

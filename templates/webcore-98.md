@@ -37,9 +37,8 @@ Webcore 98 includes problem and solution, market size, pricing, roadmap, timelin
 Creative studios, web and app launches, retro tech brands, Gen Z campaigns and fun pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/0newjp8do6nk
+- Payhip: https://payhip.com/b/lfqi5
 
 ## FAQ
 **Do I need to install any fonts?**
