@@ -39,6 +39,7 @@ Creative and design studios, gaming, fashion and streetwear, music and art, bold
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/10egnd7x9lkg
 - Payhip: https://payhip.com/b/nBQJ8
+- Gumroad: https://meggystudio.gumroad.com/l/xcbwl?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

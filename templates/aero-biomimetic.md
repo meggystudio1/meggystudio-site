@@ -39,6 +39,7 @@ Mobility and aviation, sustainability brands, engineering and product design, cl
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/wwx0p64pdzro
 - Payhip: https://payhip.com/b/Jkdjh
+- Gumroad: https://meggystudio.gumroad.com/l/rckfy?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

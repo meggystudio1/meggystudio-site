@@ -39,6 +39,7 @@ Space and aerospace startups, engineering firms, deep tech, product launches, in
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/0jw9yq2odoo8
 - Payhip: https://payhip.com/b/5gnw4
+- Gumroad: https://meggystudio.gumroad.com/l/kkqrw?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

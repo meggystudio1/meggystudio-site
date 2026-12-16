@@ -39,6 +39,7 @@ Engineering and hardware teams, drones and mobility, aerospace, robotics, precis
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/7ne2ylo65674
 - Payhip: https://payhip.com/b/lrPyO
+- Gumroad: https://meggystudio.gumroad.com/l/yxsmv?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

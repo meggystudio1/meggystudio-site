@@ -39,6 +39,7 @@ Architecture and design studios, real estate and property tech, construction and
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/6oexr4j5vk9z
 - Payhip: https://payhip.com/b/5qWVi
+- Gumroad: https://meggystudio.gumroad.com/l/xlkayv?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

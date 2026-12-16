@@ -39,6 +39,7 @@ Wellness and spa brands, interior and architecture, audio and music products, li
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/6kz9gy1ozmmz
 - Payhip: https://payhip.com/b/LHrSd
+- Gumroad: https://meggystudio.gumroad.com/l/njloym?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

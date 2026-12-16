@@ -39,6 +39,7 @@ Deep tech and quantum startups, research labs, fintech, engineering firms, premi
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/mnxq6m91w3d1
 - Payhip: https://payhip.com/b/lZAfa
+- Gumroad: https://meggystudio.gumroad.com/l/lqkbxf?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

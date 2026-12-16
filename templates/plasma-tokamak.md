@@ -39,6 +39,7 @@ Energy and climate tech, fusion and science startups, deep tech, data platforms,
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/zlxm7yvzwlpy
 - Payhip: https://payhip.com/b/7Oy9C
+- Gumroad: https://meggystudio.gumroad.com/l/ygrlut?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

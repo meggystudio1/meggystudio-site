@@ -39,6 +39,7 @@ Aerospace and space tech, climate and weather data, defense and security tech, d
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/yvxz4jr5vp90
 - Payhip: https://payhip.com/b/MXqz1
+- Gumroad: https://meggystudio.gumroad.com/l/cqxrkx?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

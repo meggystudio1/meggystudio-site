@@ -39,6 +39,7 @@ Retail and food and beverage brands, gaming and esports, nightlife and events, s
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/gm2v5zrnpz11
 - Payhip: https://payhip.com/b/oX9Pt
+- Gumroad: https://meggystudio.gumroad.com/l/byhijb?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**
