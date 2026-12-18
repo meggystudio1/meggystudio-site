@@ -39,6 +39,7 @@ Robotics and wearables, medtech and rehab, sports science, hardware startups, mo
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/zoxdq9jq2m2y
 - Payhip: https://payhip.com/b/ozu1U
+- Gumroad: https://meggystudio.gumroad.com/l/uddmiu?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

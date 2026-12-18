@@ -39,6 +39,7 @@ Logistics and supply chain, infrastructure and construction, industrial and hard
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/dnj9737vzv1x
 - Payhip: https://payhip.com/b/5rOzE
+- Gumroad: https://meggystudio.gumroad.com/l/rvalft?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

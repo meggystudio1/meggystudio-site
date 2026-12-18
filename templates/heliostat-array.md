@@ -39,6 +39,7 @@ Clean energy and solar, climate tech, infrastructure funds, luxury and premium b
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/1pe1rnjg4exj
 - Payhip: https://payhip.com/b/LyFWr
+- Gumroad: https://meggystudio.gumroad.com/l/oklbqa?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -39,6 +39,7 @@ Company profiles, annual reviews, consulting firms, corporate strategy, B2B sale
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/z5xplo6qy898
 - Payhip: https://payhip.com/b/SXiIO
+- Gumroad: https://meggystudio.gumroad.com/l/ydvihu?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

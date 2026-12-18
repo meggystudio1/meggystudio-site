@@ -37,9 +37,8 @@ Retro Cyberpunk includes problem and solution, market size, pricing, roadmap, ti
 Hardware and tech brands, design studios, product launches, startup pitches and bold creative decks.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/kkxvvdol2onn
+- Payhip: https://payhip.com/b/uK40G
 
 ## FAQ
 **Do I need to install any fonts?**

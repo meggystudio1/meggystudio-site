@@ -39,6 +39,7 @@ Fintech and digital banks, wealth and asset management, insurance, cybersecurity
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/wgx50pgqeq3e
 - Payhip: https://payhip.com/b/bh5z0
+- Gumroad: https://meggystudio.gumroad.com/l/dprvwx?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

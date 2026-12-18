@@ -39,6 +39,7 @@ Marketing and growth agencies, startup pitches, digital campaigns, client propos
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/vyxj3ze4v3ox
 - Payhip: https://payhip.com/b/0Avix
+- Gumroad: https://meggystudio.gumroad.com/l/ghspci?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

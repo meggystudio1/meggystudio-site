@@ -39,6 +39,7 @@ AI and machine learning platforms, data and analytics, developer tools, cybersec
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/r3kgw0zq1jl9
 - Payhip: https://payhip.com/b/Fy97w
+- Gumroad: https://meggystudio.gumroad.com/l/fzfbw?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

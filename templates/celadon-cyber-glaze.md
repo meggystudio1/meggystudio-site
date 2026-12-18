@@ -39,6 +39,7 @@ Luxury and craft brands, premium hardware, fintech and wealth, heritage brands g
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/4ge0kj4j5oop
 - Payhip: https://payhip.com/b/8b3RP
+- Gumroad: https://meggystudio.gumroad.com/l/fapgmv?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

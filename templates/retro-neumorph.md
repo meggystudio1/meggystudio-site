@@ -37,9 +37,8 @@ Retro Neumorph includes problem and solution, market size, pricing, roadmap, tim
 Product and industrial design, audio and hardware brands, apps, creative studios and product launches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/ggmppy8w688n
+- Payhip: https://payhip.com/b/ShUlq
 
 ## FAQ
 **Do I need to install any fonts?**

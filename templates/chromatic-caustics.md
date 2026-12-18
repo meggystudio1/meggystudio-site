@@ -39,6 +39,7 @@ Design and creative studios, beauty and wellness brands, lighting and interiors,
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/jgxe18o9nw4z
 - Payhip: https://payhip.com/b/MiTum
+- Gumroad: https://meggystudio.gumroad.com/l/jtnhia?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

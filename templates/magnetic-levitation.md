@@ -39,6 +39,7 @@ Mobility and transport, rail and infrastructure, engineering teams, SaaS and das
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/0pelj4999x0p
 - Payhip: https://payhip.com/b/fF7qM
+- Gumroad: https://meggystudio.gumroad.com/l/loeahp?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

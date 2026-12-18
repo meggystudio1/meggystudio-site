@@ -37,9 +37,8 @@ AI Data Center includes problem and solution, market size, pricing, roadmap, tim
 AI and cloud startups, data center and infrastructure teams, SaaS dashboards, product launches and tech pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/kzx77gl9613g
+- Payhip: https://payhip.com/b/mX9Ya
 
 ## FAQ
 **Do I need to install any fonts?**

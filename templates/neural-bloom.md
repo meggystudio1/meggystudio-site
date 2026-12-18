@@ -37,9 +37,8 @@ Neural Bloom includes problem and solution, market size, pricing, roadmap, timel
 Research and science brands, data and network products, creative studios and future-focused pitch decks.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/8le11z9xmlw5
+- Payhip: https://payhip.com/b/Rpjon
 
 ## FAQ
 **Do I need to install any fonts?**
