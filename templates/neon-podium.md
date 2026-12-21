@@ -39,6 +39,7 @@ Game studios, product drops, creative labs, launch events, esports showcases and
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/yrx25gd2v8dm
 - Payhip: https://payhip.com/b/GyxL8
+- Gumroad: https://meggystudio.gumroad.com/l/ibocyx?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

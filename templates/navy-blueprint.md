@@ -39,6 +39,7 @@ Business plans, consulting and professional services, small business growth, inv
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/opxwn2w40gnl
 - Payhip: https://payhip.com/b/CU85w
+- Gumroad: https://meggystudio.gumroad.com/l/aaksi?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

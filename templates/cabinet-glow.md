@@ -39,6 +39,7 @@ Arcades and game centers, game nights, entertainment venues, event countdowns an
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/nzepk4k10pxd
 - Payhip: https://payhip.com/b/lL9TA
+- Gumroad: https://meggystudio.gumroad.com/l/wrgscn?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

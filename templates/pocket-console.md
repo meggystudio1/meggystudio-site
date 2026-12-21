@@ -39,6 +39,7 @@ Game studios, indie developers, esports teams, game launches, streamers and play
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/knxkdozpgk71
 - Payhip: https://payhip.com/b/HmqVi
+- Gumroad: https://meggystudio.gumroad.com/l/agqykh?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

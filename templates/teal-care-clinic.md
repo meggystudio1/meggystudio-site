@@ -39,6 +39,7 @@ Clinics and hospitals, health startups, telemedicine apps, medical reports and h
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/g38k7jjjl47x
 - Payhip: https://payhip.com/b/NtmR9
+- Gumroad: https://meggystudio.gumroad.com/l/ytaftw?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

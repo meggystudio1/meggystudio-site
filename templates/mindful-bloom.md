@@ -39,6 +39,7 @@ Mental health and wellness apps, coaching, yoga and meditation studios, self-car
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/75ekv677vk05
 - Payhip: https://payhip.com/b/VsGTp
+- Gumroad: https://meggystudio.gumroad.com/l/yzbtwg?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

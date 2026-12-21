@@ -736,43 +736,53 @@
  },
  "aurora-ledger": {
   "Lynk.id": "https://lynk.id/meggystudio1/5kegdzpg06en",
-  "Payhip": "https://payhip.com/b/H1cOj"
+  "Payhip": "https://payhip.com/b/H1cOj",
+  "Gumroad": "https://meggystudio.gumroad.com/l/vaflnf?wanted=true"
  },
  "navy-blueprint": {
   "Lynk.id": "https://lynk.id/meggystudio1/opxwn2w40gnl",
-  "Payhip": "https://payhip.com/b/CU85w"
+  "Payhip": "https://payhip.com/b/CU85w",
+  "Gumroad": "https://meggystudio.gumroad.com/l/aaksi?wanted=true"
  },
  "gradient-frontier": {
   "Lynk.id": "https://lynk.id/meggystudio1/zqxdv7qpj143",
-  "Payhip": "https://payhip.com/b/wN3hc"
+  "Payhip": "https://payhip.com/b/wN3hc",
+  "Gumroad": "https://meggystudio.gumroad.com/l/gdxhp?wanted=true"
  },
  "teal-care-clinic": {
   "Lynk.id": "https://lynk.id/meggystudio1/g38k7jjjl47x",
-  "Payhip": "https://payhip.com/b/NtmR9"
+  "Payhip": "https://payhip.com/b/NtmR9",
+  "Gumroad": "https://meggystudio.gumroad.com/l/ytaftw?wanted=true"
  },
  "mindful-bloom": {
   "Lynk.id": "https://lynk.id/meggystudio1/75ekv677vk05",
-  "Payhip": "https://payhip.com/b/VsGTp"
+  "Payhip": "https://payhip.com/b/VsGTp",
+  "Gumroad": "https://meggystudio.gumroad.com/l/yzbtwg?wanted=true"
  },
  "pocket-console": {
   "Lynk.id": "https://lynk.id/meggystudio1/knxkdozpgk71",
-  "Payhip": "https://payhip.com/b/HmqVi"
+  "Payhip": "https://payhip.com/b/HmqVi",
+  "Gumroad": "https://meggystudio.gumroad.com/l/agqykh?wanted=true"
  },
  "play-quest": {
   "Lynk.id": "https://lynk.id/meggystudio1/01e9y8mkjvqq",
-  "Payhip": "https://payhip.com/b/iD5XG"
+  "Payhip": "https://payhip.com/b/iD5XG",
+  "Gumroad": "https://meggystudio.gumroad.com/l/yqvcej?wanted=true"
  },
  "cabinet-glow": {
   "Lynk.id": "https://lynk.id/meggystudio1/nzepk4k10pxd",
-  "Payhip": "https://payhip.com/b/lL9TA"
+  "Payhip": "https://payhip.com/b/lL9TA",
+  "Gumroad": "https://meggystudio.gumroad.com/l/wrgscn?wanted=true"
  },
  "neon-podium": {
   "Lynk.id": "https://lynk.id/meggystudio1/yrx25gd2v8dm",
-  "Payhip": "https://payhip.com/b/GyxL8"
+  "Payhip": "https://payhip.com/b/GyxL8",
+  "Gumroad": "https://meggystudio.gumroad.com/l/ibocyx?wanted=true"
  },
  "runner-lane": {
   "Lynk.id": "https://lynk.id/meggystudio1/eljgorg1n879",
-  "Payhip": "https://payhip.com/b/tjolx"
+  "Payhip": "https://payhip.com/b/tjolx",
+  "Gumroad": "https://meggystudio.gumroad.com/l/ngjnhy?wanted=true"
  },
  "neon-alley": {
   "Lynk.id": "https://lynk.id/meggystudio1/mwxe0jwggxdw",
@@ -865,5 +875,20 @@
  "science-dna": {
   "Lynk.id": "https://lynk.id/meggystudio1/kox1183568y8",
   "Payhip": "https://payhip.com/b/03EKU"
- }
+ },
+ "parisian-bouquiniste": {},
+ "savile-row": {},
+ "grand-concierge": {},
+ "darkroom-35mm": {},
+ "milanese-terrazzo": {},
+ "son-mai-lacquer": {},
+ "jutland-maritime": {},
+ "barro-rojo": {},
+ "marrakesh-tadelakt": {},
+ "volterra": {},
+ "cotswold-stonemason": {},
+ "sichuan-bamboo-weaver": {},
+ "hebridean-tweed": {},
+ "lisbon-azulejo": {},
+ "botanical-herbarium": {}
 }

@@ -39,6 +39,7 @@ Investor updates, private equity and venture funds, fintech, annual and quarterl
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/5kegdzpg06en
 - Payhip: https://payhip.com/b/H1cOj
+- Gumroad: https://meggystudio.gumroad.com/l/vaflnf?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

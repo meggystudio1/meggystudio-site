@@ -39,6 +39,7 @@ Mobile games, app launches, esports teams, growth and download reports, startup 
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/eljgorg1n879
 - Payhip: https://payhip.com/b/tjolx
+- Gumroad: https://meggystudio.gumroad.com/l/ngjnhy?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

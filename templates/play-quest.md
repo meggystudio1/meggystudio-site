@@ -39,6 +39,7 @@ Game launches, tournaments, events, quests and challenges, community programs an
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/01e9y8mkjvqq
 - Payhip: https://payhip.com/b/iD5XG
+- Gumroad: https://meggystudio.gumroad.com/l/yqvcej?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

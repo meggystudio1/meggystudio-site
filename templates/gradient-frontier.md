@@ -39,6 +39,7 @@ Tech companies, SaaS and platforms, product launches, innovation and digital tra
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/zqxdv7qpj143
 - Payhip: https://payhip.com/b/wN3hc
+- Gumroad: https://meggystudio.gumroad.com/l/gdxhp?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**
