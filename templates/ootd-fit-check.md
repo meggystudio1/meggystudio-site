@@ -38,9 +38,8 @@ OOTD Fit Check includes problem and solution, market size, pricing, roadmap, tim
 Fashion creators and influencers, stylists, clothing shops and streetwear brands, style guides, social media and lookbook content.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/xox4w49vlrpl
+- Payhip: https://payhip.com/b/LVd3U
 
 ## FAQ
 **Do I need to install any fonts?**

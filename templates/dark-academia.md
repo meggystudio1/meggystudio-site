@@ -39,6 +39,7 @@ Education, publishing, book clubs, museums, libraries, research talks and litera
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/57exp3o94d8n
 - Payhip: https://payhip.com/b/Rc50C
+- Gumroad: https://meggystudio.gumroad.com/l/lzqoci?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

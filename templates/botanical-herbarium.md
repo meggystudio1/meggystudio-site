@@ -38,9 +38,8 @@ Botanical Herbarium includes problem and solution, market size, pricing, roadmap
 Science and research, schools and universities, gardens and florists, skincare and natural brands, museums and nature projects.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/d5r4yp06pyle
+- Payhip: https://payhip.com/b/9aGfQ
 
 ## FAQ
 **Do I need to install any fonts?**

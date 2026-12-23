@@ -38,9 +38,8 @@ Ribbon Pastel includes problem and solution, market size, pricing, roadmap, time
 Beauty and fashion brands, gift and flower shops, bakeries, weddings and events, feminine brand pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/v1xzm1p16nx3
+- Payhip: https://payhip.com/b/fd0yu
 
 ## FAQ
 **Do I need to install any fonts?**

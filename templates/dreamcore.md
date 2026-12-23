@@ -38,9 +38,8 @@ Dreamcore includes problem and solution, market size, pricing, roadmap, timeline
 Content creators, music releases and albums, art and photo projects, sleep and wellness brands, Gen Z pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/dgmr9r8n9xx9
+- Payhip: https://payhip.com/b/o1p0E
 
 ## FAQ
 **Do I need to install any fonts?**

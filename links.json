@@ -786,39 +786,48 @@
  },
  "neon-alley": {
   "Lynk.id": "https://lynk.id/meggystudio1/mwxe0jwggxdw",
-  "Payhip": "https://payhip.com/b/pIcLu"
+  "Payhip": "https://payhip.com/b/pIcLu",
+  "Gumroad": "https://meggystudio.gumroad.com/l/fsxbi?wanted=true"
  },
  "pinball-tilt": {
   "Lynk.id": "https://lynk.id/meggystudio1/x2xkpwvvyx9g",
-  "Payhip": "https://payhip.com/b/sRMAO"
+  "Payhip": "https://payhip.com/b/sRMAO",
+  "Gumroad": "https://meggystudio.gumroad.com/l/dftizh?wanted=true"
  },
  "capsule-gacha": {
   "Lynk.id": "https://lynk.id/meggystudio1/0we5q7ow7qed",
-  "Payhip": "https://payhip.com/b/1XP2d"
+  "Payhip": "https://payhip.com/b/1XP2d",
+  "Gumroad": "https://meggystudio.gumroad.com/l/syxybf?wanted=true"
  },
  "sale-receipt": {
   "Lynk.id": "https://lynk.id/meggystudio1/78e1295veve3",
-  "Payhip": "https://payhip.com/b/ApDQd"
+  "Payhip": "https://payhip.com/b/ApDQd",
+  "Gumroad": "https://meggystudio.gumroad.com/l/apugbz?wanted=true"
  },
  "bento-cyber": {
   "Lynk.id": "https://lynk.id/meggystudio1/zgxpdwe4ppw3",
-  "Payhip": "https://payhip.com/b/DAcVd"
+  "Payhip": "https://payhip.com/b/DAcVd",
+  "Gumroad": "https://meggystudio.gumroad.com/l/jjknux?wanted=true"
  },
  "dark-academia": {
   "Lynk.id": "https://lynk.id/meggystudio1/57exp3o94d8n",
-  "Payhip": "https://payhip.com/b/Rc50C"
+  "Payhip": "https://payhip.com/b/Rc50C",
+  "Gumroad": "https://meggystudio.gumroad.com/l/lzqoci?wanted=true"
  },
  "light-academia": {
   "Lynk.id": "https://lynk.id/meggystudio1/7jel86e94kpo",
-  "Payhip": "https://payhip.com/b/N9Lov"
+  "Payhip": "https://payhip.com/b/N9Lov",
+  "Gumroad": "https://meggystudio.gumroad.com/l/rowngx?wanted=true"
  },
  "candy-pop": {
   "Lynk.id": "https://lynk.id/meggystudio1/m5xgypm1zmr0",
-  "Payhip": "https://payhip.com/b/dU1pS"
+  "Payhip": "https://payhip.com/b/dU1pS",
+  "Gumroad": "https://meggystudio.gumroad.com/l/wcwxt?wanted=true"
  },
  "70s-groovy": {
   "Lynk.id": "https://lynk.id/meggystudio1/ojxpl8p9zo6m",
-  "Payhip": "https://payhip.com/b/qS2vl"
+  "Payhip": "https://payhip.com/b/qS2vl",
+  "Gumroad": "https://meggystudio.gumroad.com/l/wejbaf?wanted=true"
  },
  "50s-retro-diner": {
   "Lynk.id": "https://lynk.id/meggystudio1/drydkwwrkwpd",
@@ -876,19 +885,178 @@
   "Lynk.id": "https://lynk.id/meggystudio1/kox1183568y8",
   "Payhip": "https://payhip.com/b/03EKU"
  },
- "parisian-bouquiniste": {},
- "savile-row": {},
- "grand-concierge": {},
- "darkroom-35mm": {},
- "milanese-terrazzo": {},
- "son-mai-lacquer": {},
- "jutland-maritime": {},
- "barro-rojo": {},
- "marrakesh-tadelakt": {},
- "volterra": {},
- "cotswold-stonemason": {},
- "sichuan-bamboo-weaver": {},
- "hebridean-tweed": {},
- "lisbon-azulejo": {},
- "botanical-herbarium": {}
+ "parisian-bouquiniste": {
+  "Lynk.id": "https://lynk.id/meggystudio1/9rkqd316xy0j",
+  "Payhip": "https://payhip.com/b/XlVJn"
+ },
+ "savile-row": {
+  "Lynk.id": "https://lynk.id/meggystudio1/qoxdrxmeg11x",
+  "Payhip": "https://payhip.com/b/Vn9ZI"
+ },
+ "grand-concierge": {
+  "Lynk.id": "https://lynk.id/meggystudio1/60emkew474ne",
+  "Payhip": "https://payhip.com/b/utRwy"
+ },
+ "darkroom-35mm": {
+  "Lynk.id": "https://lynk.id/meggystudio1/mexj2x636wwv",
+  "Payhip": "https://payhip.com/b/grxuv"
+ },
+ "milanese-terrazzo": {
+  "Lynk.id": "https://lynk.id/meggystudio1/x1xknxz1v404",
+  "Payhip": "https://payhip.com/b/6415Z"
+ },
+ "son-mai-lacquer": {
+  "Lynk.id": "https://lynk.id/meggystudio1/gr03q2e5l6r9",
+  "Payhip": "https://payhip.com/b/smJDi"
+ },
+ "jutland-maritime": {
+  "Lynk.id": "https://lynk.id/meggystudio1/8xek474y9oj8",
+  "Payhip": "https://payhip.com/b/MR7Do"
+ },
+ "barro-rojo": {
+  "Lynk.id": "https://lynk.id/meggystudio1/32ed85l6rmeo",
+  "Payhip": "https://payhip.com/b/T40mq"
+ },
+ "marrakesh-tadelakt": {
+  "Lynk.id": "https://lynk.id/meggystudio1/ydxg396jdl8y",
+  "Payhip": "https://payhip.com/b/tm9jv"
+ },
+ "volterra": {
+  "Lynk.id": "https://lynk.id/meggystudio1/ewo40z1201vz",
+  "Payhip": "https://payhip.com/b/xYAtr"
+ },
+ "cotswold-stonemason": {
+  "Lynk.id": "https://lynk.id/meggystudio1/7pe4x8mxqzdx",
+  "Payhip": "https://payhip.com/b/Tj6eA"
+ },
+ "sichuan-bamboo-weaver": {
+  "Lynk.id": "https://lynk.id/meggystudio1/2xe5n82knme8",
+  "Payhip": "https://payhip.com/b/HGAJZ"
+ },
+ "hebridean-tweed": {
+  "Lynk.id": "https://lynk.id/meggystudio1/22ezmg1p5wxw",
+  "Payhip": "https://payhip.com/b/TEcVo"
+ },
+ "lisbon-azulejo": {
+  "Lynk.id": "https://lynk.id/meggystudio1/x4xldvd8r5yr",
+  "Payhip": "https://payhip.com/b/u8PRU"
+ },
+ "botanical-herbarium": {
+  "Lynk.id": "https://lynk.id/meggystudio1/d5r4yp06pyle",
+  "Payhip": "https://payhip.com/b/9aGfQ"
+ },
+ "denim-workshop": {
+  "Lynk.id": "https://lynk.id/meggystudio1/jvxyq3eg6l76",
+  "Payhip": "https://payhip.com/b/DHcx0"
+ },
+ "jewellery-boutique": {
+  "Lynk.id": "https://lynk.id/meggystudio1/21eod7ejx9j0",
+  "Payhip": "https://payhip.com/b/sbXL3"
+ },
+ "aquarium": {
+  "Lynk.id": "https://lynk.id/meggystudio1/j3xyq5p2v40x",
+  "Gumroad": "https://meggystudio.gumroad.com/l/uktjosk?wanted=true",
+  "Payhip": "https://payhip.com/b/FcE3I"
+ },
+ "cover-magazine": {
+  "Lynk.id": "https://lynk.id/meggystudio1/y8x41k8j0p2n",
+  "Payhip": "https://payhip.com/b/FOEp9"
+ },
+ "fashion-brand-pitch": {
+  "Lynk.id": "https://lynk.id/meggystudio1/wwxp5glelzkd",
+  "Payhip": "https://payhip.com/b/L2aGr"
+ },
+ "fabric-textile-factory": {
+  "Lynk.id": "https://lynk.id/meggystudio1/vvx34yewex1v",
+  "Payhip": "https://payhip.com/b/abPFe"
+ },
+ "vintage-thrift": {
+  "Lynk.id": "https://lynk.id/meggystudio1/28egng1xyo51",
+  "Payhip": "https://payhip.com/b/I1fM0"
+ },
+ "ootd-fit-check": {
+  "Lynk.id": "https://lynk.id/meggystudio1/xox4w49vlrpl",
+  "Payhip": "https://payhip.com/b/LVd3U"
+ },
+ "vintage-postcard": {
+  "Lynk.id": "https://lynk.id/meggystudio1/n9edmd7n45w8",
+  "Payhip": "https://payhip.com/b/NLg2f"
+ },
+ "corporate-strategy": {
+  "Lynk.id": "https://lynk.id/meggystudio1/7ke8x83qggel",
+  "Payhip": "https://payhip.com/b/WbMDG"
+ },
+ "neo-tribal": {
+  "Lynk.id": "https://lynk.id/meggystudio1/z6xo5o9m5j3q",
+  "Payhip": "https://payhip.com/b/JykfM"
+ },
+ "dreamcore": {
+  "Lynk.id": "https://lynk.id/meggystudio1/dgmr9r8n9xx9",
+  "Payhip": "https://payhip.com/b/o1p0E"
+ },
+ "ribbon-pastel": {
+  "Lynk.id": "https://lynk.id/meggystudio1/v1xzm1p16nx3",
+  "Payhip": "https://payhip.com/b/fd0yu"
+ },
+ "outdoor-technical": {
+  "Lynk.id": "https://lynk.id/meggystudio1/kgxnrg0ykere",
+  "Payhip": "https://payhip.com/b/cw8lr"
+ },
+ "neo-tokyo-street-poster": {
+  "Lynk.id": "https://lynk.id/meggystudio1/5re1yr6x26n6",
+  "Payhip": "https://payhip.com/b/cr5hN"
+ },
+ "old-map-cartography": {
+  "Lynk.id": "https://lynk.id/meggystudio1/9xkd9gxmmrr5",
+  "Payhip": "https://payhip.com/b/23LHx"
+ },
+ "lumina-superglass": {
+  "Lynk.id": "https://lynk.id/meggystudio1/n7e96njre6p8",
+  "Payhip": "https://payhip.com/b/b6SkJ"
+ },
+ "cinema-ticket": {
+  "Lynk.id": "https://lynk.id/meggystudio1/63e7nxo4v8eq",
+  "Payhip": "https://payhip.com/b/S3b4J"
+ },
+ "digital-art": {
+  "Lynk.id": "https://lynk.id/meggystudio1/r1k2wpz3g7o2",
+  "Payhip": "https://payhip.com/b/Nh60o"
+ },
+ "dark-bold-futuristic": {
+  "Lynk.id": "https://lynk.id/meggystudio1/qgx92jvv1qqr",
+  "Payhip": "https://payhip.com/b/pXAJO"
+ },
+ "urban-planning": {
+  "Lynk.id": "https://lynk.id/meggystudio1/wzxmpj1lx1ez",
+  "Payhip": "https://payhip.com/b/rC8g5"
+ },
+ "sleek-futuristic": {
+  "Lynk.id": "https://lynk.id/meggystudio1/nge2k04e0p0q",
+  "Payhip": "https://payhip.com/b/Q9sGv"
+ },
+ "maximalist-documenter": {
+  "Lynk.id": "https://lynk.id/meggystudio1/x6xdp8ox6vjw",
+  "Payhip": "https://payhip.com/b/0Zxwn"
+ },
+ "mixed-media-collage": {
+  "Lynk.id": "https://lynk.id/meggystudio1/4peld4kwzxno",
+  "Payhip": "https://payhip.com/b/WN7Tu"
+ },
+ "academic-research": {
+  "Lynk.id": "https://lynk.id/meggystudio1/pgxlk17rvnzd",
+  "Payhip": "https://payhip.com/b/HOdqT"
+ },
+ "encyclopedic-guide": {
+  "Lynk.id": "https://lynk.id/meggystudio1/0ke1dydr21rx",
+  "Payhip": "https://payhip.com/b/1wAYx"
+ },
+ "subway-wayfinding": {},
+ "creative-nutrition-facts": {},
+ "memphis-style": {},
+ "de-stijl": {},
+ "russian-constructivism": {},
+ "art-nouveau": {},
+ "psychedelic-60s": {},
+ "optical-illusion": {},
+ "editorial-surrealism": {}
 }

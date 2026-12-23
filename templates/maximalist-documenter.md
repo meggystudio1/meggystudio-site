@@ -38,9 +38,8 @@ Maximalist Documenter includes problem and solution, market size, pricing, roadm
 Documentaries and journalism, podcasts and true story shows, photographers, mystery events, storytelling brands.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/x6xdp8ox6vjw
+- Payhip: https://payhip.com/b/0Zxwn
 
 ## FAQ
 **Do I need to install any fonts?**

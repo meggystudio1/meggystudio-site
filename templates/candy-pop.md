@@ -39,6 +39,7 @@ Candy and dessert brands, kids and family products, playful apps, parties and ev
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/m5xgypm1zmr0
 - Payhip: https://payhip.com/b/dU1pS
+- Gumroad: https://meggystudio.gumroad.com/l/wcwxt?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

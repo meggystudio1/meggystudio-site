@@ -38,9 +38,8 @@ Old Map Cartography includes problem and solution, market size, pricing, roadmap
 Travel and tourism, history and education, heritage and craft brands, museums, storytelling and expedition decks.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/9xkd9gxmmrr5
+- Payhip: https://payhip.com/b/23LHx
 
 ## FAQ
 **Do I need to install any fonts?**

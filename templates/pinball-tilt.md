@@ -39,6 +39,7 @@ Arcades and game bars, game launches, events, retro and 80s themed brands, enter
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/x2xkpwvvyx9g
 - Payhip: https://payhip.com/b/sRMAO
+- Gumroad: https://meggystudio.gumroad.com/l/dftizh?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

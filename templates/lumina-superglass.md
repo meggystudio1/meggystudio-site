@@ -38,9 +38,8 @@ Lumina Superglass includes problem and solution, market size, pricing, roadmap, 
 Apps and SaaS products, tech startups, UI and product launches, digital agencies, investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/n7e96njre6p8
+- Payhip: https://payhip.com/b/b6SkJ
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -38,9 +38,8 @@ Vintage Thrift includes problem and solution, market size, pricing, roadmap, tim
 Thrift and vintage stores, resale and consignment brands, pop-up markets, circular fashion projects and small shop pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/28egng1xyo51
+- Payhip: https://payhip.com/b/I1fM0
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -38,9 +38,8 @@ Fashion Brand Pitch includes problem and solution, market size, pricing, roadmap
 Fashion labels and clothing startups, lookbooks and collection launches, boutiques, stylists and agencies, brand and investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/wwxp5glelzkd
+- Payhip: https://payhip.com/b/L2aGr
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -38,9 +38,8 @@ Parisian Bouquiniste includes problem and solution, market size, pricing, roadma
 Publishers, bookshops and libraries, writers and literary events, cafes, heritage and craft brands, education and culture projects.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/9rkqd316xy0j
+- Payhip: https://payhip.com/b/XlVJn
 
 ## FAQ
 **Do I need to install any fonts?**

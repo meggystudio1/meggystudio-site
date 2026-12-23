@@ -38,9 +38,8 @@ Jutland Maritime includes problem and solution, market size, pricing, roadmap, t
 Travel and coastal brands, seafood and restaurants, shipping and logistics, outdoor and sailing clubs, sustainability and ocean projects.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/8xek474y9oj8
+- Payhip: https://payhip.com/b/MR7Do
 
 ## FAQ
 **Do I need to install any fonts?**

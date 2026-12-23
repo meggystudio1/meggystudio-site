@@ -38,9 +38,8 @@ Grand Concierge includes problem and solution, market size, pricing, roadmap, ti
 Hotels and hospitality, travel and tourism brands, restaurants and cafes, wedding and event planners, boutique shops and lifestyle pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/60emkew474ne
+- Payhip: https://payhip.com/b/utRwy
 
 ## FAQ
 **Do I need to install any fonts?**

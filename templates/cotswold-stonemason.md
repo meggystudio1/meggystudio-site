@@ -38,9 +38,8 @@ Cotswold Stonemason includes problem and solution, market size, pricing, roadmap
 Construction and builders, architecture and real estate, heritage and restoration trades, countryside hotels, landscaping and craft brands.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/7pe4x8mxqzdx
+- Payhip: https://payhip.com/b/Tj6eA
 
 ## FAQ
 **Do I need to install any fonts?**

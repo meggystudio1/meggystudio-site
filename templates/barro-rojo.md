@@ -38,9 +38,8 @@ Barro Rojo includes problem and solution, market size, pricing, roadmap, timelin
 Food and drink brands, restaurants and cafes, artisans and craft shops, travel and tourism, community and cultural projects.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/32ed85l6rmeo
+- Payhip: https://payhip.com/b/T40mq
 
 ## FAQ
 **Do I need to install any fonts?**

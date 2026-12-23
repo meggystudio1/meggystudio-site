@@ -38,9 +38,8 @@ Urban Planning includes problem and solution, market size, pricing, roadmap, tim
 Urban planners and architects, real estate developers, government and city projects, transport and community proposals.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/wzxmpj1lx1ez
+- Payhip: https://payhip.com/b/rC8g5
 
 ## FAQ
 **Do I need to install any fonts?**

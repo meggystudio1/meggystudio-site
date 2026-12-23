@@ -39,6 +39,7 @@ Online courses, education, writing studios, libraries, bookshops and slow-living
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/7jel86e94kpo
 - Payhip: https://payhip.com/b/N9Lov
+- Gumroad: https://meggystudio.gumroad.com/l/rowngx?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

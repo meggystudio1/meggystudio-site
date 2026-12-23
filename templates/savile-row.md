@@ -38,9 +38,8 @@ Savile Row includes problem and solution, market size, pricing, roadmap, timelin
 Fashion and menswear brands, tailors and ateliers, consultants and agencies, premium services, luxury retail and investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/qoxdrxmeg11x
+- Payhip: https://payhip.com/b/Vn9ZI
 
 ## FAQ
 **Do I need to install any fonts?**

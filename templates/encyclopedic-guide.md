@@ -38,9 +38,8 @@ Encyclopedic Guide includes problem and solution, market size, pricing, roadmap,
 Schools and teachers, museums and zoos, nature and outdoor brands, science communicators, kids education.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/0ke1dydr21rx
+- Payhip: https://payhip.com/b/1wAYx
 
 ## FAQ
 **Do I need to install any fonts?**

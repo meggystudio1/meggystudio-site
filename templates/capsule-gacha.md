@@ -39,6 +39,7 @@ Game apps, rewards and loyalty programs, gacha and prize campaigns, toy and coll
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/0we5q7ow7qed
 - Payhip: https://payhip.com/b/1XP2d
+- Gumroad: https://meggystudio.gumroad.com/l/syxybf?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

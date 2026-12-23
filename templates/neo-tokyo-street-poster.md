@@ -38,9 +38,8 @@ Neo Tokyo Street Poster includes problem and solution, market size, pricing, roa
 Food and drink brands, ramen and street food, streetwear, events and festivals, music and pop culture pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/5re1yr6x26n6
+- Payhip: https://payhip.com/b/cr5hN
 
 ## FAQ
 **Do I need to install any fonts?**

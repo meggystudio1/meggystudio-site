@@ -38,9 +38,8 @@ Milanese Terrazzo includes problem and solution, market size, pricing, roadmap, 
 Design and architecture studios, creative agencies, interior and product brands, startups with a bold voice, workshops and portfolios.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/x1xknxz1v404
+- Payhip: https://payhip.com/b/6415Z
 
 ## FAQ
 **Do I need to install any fonts?**

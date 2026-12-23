@@ -38,9 +38,8 @@ Vintage Postcard includes problem and solution, market size, pricing, roadmap, t
 Travel agencies and tourism, hotels and guesthouses, travel creators and bloggers, gift and stationery shops, storytelling and event decks.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/n9edmd7n45w8
+- Payhip: https://payhip.com/b/NLg2f
 
 ## FAQ
 **Do I need to install any fonts?**

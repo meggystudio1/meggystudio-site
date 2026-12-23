@@ -39,6 +39,7 @@ Music and events, festivals, creative studios, retro and vintage brands and fun 
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/ojxpl8p9zo6m
 - Payhip: https://payhip.com/b/qS2vl
+- Gumroad: https://meggystudio.gumroad.com/l/wejbaf?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

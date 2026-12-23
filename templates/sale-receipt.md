@@ -39,6 +39,7 @@ Retail brands, sales campaigns, e-commerce stores, shopping events and promo pit
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/78e1295veve3
 - Payhip: https://payhip.com/b/ApDQd
+- Gumroad: https://meggystudio.gumroad.com/l/apugbz?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

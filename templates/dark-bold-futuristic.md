@@ -38,9 +38,8 @@ Dark Bold Futuristic includes problem and solution, market size, pricing, roadma
 Tech startups, robotics and engineering, hardware and product launches, data and security companies, investor pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/qgx92jvv1qqr
+- Payhip: https://payhip.com/b/pXAJO
 
 ## FAQ
 **Do I need to install any fonts?**

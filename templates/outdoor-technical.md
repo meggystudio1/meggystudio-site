@@ -38,9 +38,8 @@ Outdoor Technical includes problem and solution, market size, pricing, roadmap, 
 Outdoor and gear brands, hiking and trail clubs, adventure travel, running and sports events, nature tourism.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/kgxnrg0ykere
+- Payhip: https://payhip.com/b/cw8lr
 
 ## FAQ
 **Do I need to install any fonts?**

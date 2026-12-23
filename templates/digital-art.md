@@ -38,9 +38,8 @@ Digital Art includes problem and solution, market size, pricing, roadmap, timeli
 Galleries and museums, digital artists, art projects and exhibitions, auctions, creative studios.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/r1k2wpz3g7o2
+- Payhip: https://payhip.com/b/Nh60o
 
 ## FAQ
 **Do I need to install any fonts?**

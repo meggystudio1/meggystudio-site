@@ -38,9 +38,8 @@ Son Mai Lacquer includes problem and solution, market size, pricing, roadmap, ti
 Craft and art studios, galleries and museums, restaurants and tea houses, heritage and luxury brands, cultural events and festivals.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/gr03q2e5l6r9
+- Payhip: https://payhip.com/b/smJDi
 
 ## FAQ
 **Do I need to install any fonts?**

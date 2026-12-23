@@ -38,9 +38,8 @@ Hebridean Tweed includes problem and solution, market size, pricing, roadmap, ti
 Fashion and textile brands, ateliers and tailors, outdoor and heritage gear, consultants and agencies, premium retail pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/22ezmg1p5wxw
+- Payhip: https://payhip.com/b/TEcVo
 
 ## FAQ
 **Do I need to install any fonts?**

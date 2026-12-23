@@ -38,9 +38,8 @@ Denim Workshop includes problem and solution, market size, pricing, roadmap, tim
 Denim and fashion labels, tailors and alteration shops, craft workshops, clothing stores and lookbooks, sustainable fashion pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/jvxyq3eg6l76
+- Payhip: https://payhip.com/b/DHcx0
 
 ## FAQ
 **Do I need to install any fonts?**

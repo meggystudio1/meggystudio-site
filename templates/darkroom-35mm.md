@@ -38,9 +38,8 @@ Darkroom 35mm includes problem and solution, market size, pricing, roadmap, time
 Photographers and filmmakers, creative and production studios, agencies, portfolios, editorial and magazine pitches, art schools.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/mexj2x636wwv
+- Payhip: https://payhip.com/b/grxuv
 
 ## FAQ
 **Do I need to install any fonts?**

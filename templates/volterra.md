@@ -38,9 +38,8 @@ Volterra includes problem and solution, market size, pricing, roadmap, timeline,
 Architecture and real estate, wine and food brands, luxury services, interior studios, hotels and classical brand pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/ewo40z1201vz
+- Payhip: https://payhip.com/b/xYAtr
 
 ## FAQ
 **Do I need to install any fonts?**

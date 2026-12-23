@@ -38,9 +38,8 @@ Mixed Media Collage includes problem and solution, market size, pricing, roadmap
 Creative studios and workshops, community events, travel and city guides, youth and lifestyle brands, zines.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/4peld4kwzxno
+- Payhip: https://payhip.com/b/WN7Tu
 
 ## FAQ
 **Do I need to install any fonts?**

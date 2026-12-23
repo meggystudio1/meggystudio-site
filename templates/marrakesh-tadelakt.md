@@ -38,9 +38,8 @@ Marrakesh Tadelakt includes problem and solution, market size, pricing, roadmap,
 Hotels and riads, interior design studios, travel and tourism, fashion and beauty brands, restaurants and hospitality pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/ydxg396jdl8y
+- Payhip: https://payhip.com/b/tm9jv
 
 ## FAQ
 **Do I need to install any fonts?**

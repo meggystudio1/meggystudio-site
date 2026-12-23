@@ -39,6 +39,7 @@ Game nights, night markets, events and festivals, nightlife venues, creative stu
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/mwxe0jwggxdw
 - Payhip: https://payhip.com/b/pIcLu
+- Gumroad: https://meggystudio.gumroad.com/l/fsxbi?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

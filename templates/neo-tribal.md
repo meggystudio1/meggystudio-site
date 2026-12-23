@@ -38,9 +38,8 @@ Neo Tribal includes problem and solution, market size, pricing, roadmap, timelin
 Tattoo studios, streetwear and merch brands, music artists and DJs, clubs and events, edgy creative studios.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/z6xo5o9m5j3q
+- Payhip: https://payhip.com/b/JykfM
 
 ## FAQ
 **Do I need to install any fonts?**

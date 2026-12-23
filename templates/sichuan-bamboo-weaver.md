@@ -38,9 +38,8 @@ Sichuan Bamboo Weaver includes problem and solution, market size, pricing, roadm
 Sustainable and eco products, craft and homeware brands, wellness and spa, tea and food, nature and community projects.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/2xe5n82knme8
+- Payhip: https://payhip.com/b/HGAJZ
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -38,9 +38,8 @@ Lisbon Azulejo includes problem and solution, market size, pricing, roadmap, tim
 Travel and tourism, hotels and restaurants, architecture and interiors, ceramics and craft brands, cultural events and city projects.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/x4xldvd8r5yr
+- Payhip: https://payhip.com/b/u8PRU
 
 ## FAQ
 **Do I need to install any fonts?**

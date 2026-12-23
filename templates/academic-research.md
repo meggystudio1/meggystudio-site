@@ -38,9 +38,8 @@ Academic Research includes problem and solution, market size, pricing, roadmap, 
 Theses and dissertations, scientific papers, lab meetings, conferences and posters, grant and funding proposals.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/pgxlk17rvnzd
+- Payhip: https://payhip.com/b/HOdqT
 
 ## FAQ
 **Do I need to install any fonts?**

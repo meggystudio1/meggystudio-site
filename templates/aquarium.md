@@ -38,9 +38,9 @@ Aquarium includes problem and solution, market size, pricing, roadmap, timeline,
 Aquariums and zoos, fish and pet stores, aquascaping studios, marine education and schools, ocean and conservation projects.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/j3xyq5p2v40x
+- Payhip: https://payhip.com/b/FcE3I
+- Gumroad: https://meggystudio.gumroad.com/l/uktjosk?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

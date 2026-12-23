@@ -38,9 +38,8 @@ Corporate Strategy includes problem and solution, market size, pricing, roadmap,
 Consulting firms and agencies, corporate and annual reports, investor updates, finance and strategy teams, B2B company pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/7ke8x83qggel
+- Payhip: https://payhip.com/b/WbMDG
 
 ## FAQ
 **Do I need to install any fonts?**

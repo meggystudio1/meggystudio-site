@@ -38,9 +38,8 @@ Cover Magazine includes problem and solution, market size, pricing, roadmap, tim
 Fashion and lifestyle brands, magazines and media, creators and personal brands, photographers and stylists, editorial and portfolio pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/y8x41k8j0p2n
+- Payhip: https://payhip.com/b/FOEp9
 
 ## FAQ
 **Do I need to install any fonts?**
