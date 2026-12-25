@@ -39,6 +39,7 @@ Restaurants, cafes and diners, food brands, menus, retro events and hospitality 
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/drydkwwrkwpd
 - Payhip: https://payhip.com/b/jNdz4
+- Gumroad: https://meggystudio.gumroad.com/l/enynfb?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

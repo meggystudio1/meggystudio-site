@@ -39,6 +39,7 @@ Events and weddings, fashion and beauty, books and film, creative studios and st
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/v6xoq7xqw99k
 - Payhip: https://payhip.com/b/30kgv
+- Gumroad: https://meggystudio.gumroad.com/l/kubtjq?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -39,6 +39,7 @@ Food and dessert brands, cute apps, kids and family products, cafes and lifestyl
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/xexgwyddegj4
 - Payhip: https://payhip.com/b/OGMX0
+- Gumroad: https://meggystudio.gumroad.com/l/pekwhk?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

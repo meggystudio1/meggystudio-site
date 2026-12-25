@@ -39,6 +39,7 @@ Travel agencies, resorts and villas, tourism boards, travel creators and holiday
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/24edkn2d7vvz
 - Payhip: https://payhip.com/b/XNPGM
+- Gumroad: https://meggystudio.gumroad.com/l/orirwf?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

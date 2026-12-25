@@ -39,6 +39,7 @@ Blockchain and crypto projects, developer platforms, fintech, tech startups and 
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/0ve74w9695l7
 - Payhip: https://payhip.com/b/5TtBC
+- Gumroad: https://meggystudio.gumroad.com/l/gyxtqp?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -39,6 +39,7 @@ Apps and SaaS, product launches, UI and design studios, tech startups and pitch 
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/lgx9l41j5541
 - Payhip: https://payhip.com/b/1K8t0
+- Gumroad: https://meggystudio.gumroad.com/l/lnbioc?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

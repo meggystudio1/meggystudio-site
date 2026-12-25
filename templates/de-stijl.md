@@ -38,9 +38,8 @@ De Stijl includes problem and solution, market size, pricing, roadmap, timeline,
 Architects and interior designers, furniture brands, branding and design studios, design schools, portfolio decks.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/p0x342p80qzq
+- Payhip: https://payhip.com/b/k8fy9
 
 ## FAQ
 **Do I need to install any fonts?**

@@ -38,9 +38,8 @@ Russian Constructivism includes problem and solution, market size, pricing, road
 Campaigns and launches, workshops and factories, manufacturing, activism and events, bold brand pitches.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/n4e210wqqrog
+- Payhip: https://payhip.com/b/oSyk8
 
 ## FAQ
 **Do I need to install any fonts?**

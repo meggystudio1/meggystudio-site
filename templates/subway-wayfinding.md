@@ -38,9 +38,8 @@ Subway Wayfinding includes problem and solution, market size, pricing, roadmap, 
 Agencies and studios, onboarding and roadmaps, transport and city projects, process and strategy decks.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/gxdkyon8lnpy
+- Payhip: https://payhip.com/b/p1c46
 
 ## FAQ
 **Do I need to install any fonts?**

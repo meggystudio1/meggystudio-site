@@ -39,6 +39,7 @@ Interior design studios, real estate, hotels and hospitality, architecture and p
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/9lk6nmzgj1l3
 - Payhip: https://payhip.com/b/ny2T0
+- Gumroad: https://meggystudio.gumroad.com/l/ekesls?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

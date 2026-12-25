@@ -39,6 +39,7 @@ AI and cloud startups, data center and infrastructure teams, SaaS dashboards, pr
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/kzx77gl9613g
 - Payhip: https://payhip.com/b/mX9Ya
+- Gumroad: https://meggystudio.gumroad.com/l/gspluc?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

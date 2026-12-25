@@ -39,6 +39,7 @@ Travel brands and agencies, tourism, creators and photographers, journals and st
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/8nepz8l27gk3
 - Payhip: https://payhip.com/b/JjeMF
+- Gumroad: https://meggystudio.gumroad.com/l/nohhh?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**

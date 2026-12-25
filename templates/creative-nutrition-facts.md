@@ -38,9 +38,8 @@ Creative Nutrition Facts includes problem and solution, market size, pricing, ro
 Food and drink brands, packaging and product launches, grocery and restaurants, creative agencies, brand profiles.
 
 ## Where to buy
-- Lynk.id: https://lynk.id/meggystudio1
-- Payhip: https://payhip.com/MeggyStudio1
-- Gumroad: https://meggystudio.gumroad.com/
+- Lynk.id: https://lynk.id/meggystudio1/zjx06983pm8r
+- Payhip: https://payhip.com/b/ftkjZ
 
 ## FAQ
 **Do I need to install any fonts?**

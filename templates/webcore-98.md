@@ -39,6 +39,7 @@ Creative studios, web and app launches, retro tech brands, Gen Z campaigns and f
 ## Where to buy
 - Lynk.id: https://lynk.id/meggystudio1/0newjp8do6nk
 - Payhip: https://payhip.com/b/lfqi5
+- Gumroad: https://meggystudio.gumroad.com/l/jtoxjn?wanted=true
 
 ## FAQ
 **Do I need to install any fonts?**
